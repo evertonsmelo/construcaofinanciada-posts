@@ -1,8 +1,9 @@
 # Agente de conteúdo — @construcaofinanciada2024
 
-Instagram da RRE Soluções Imobiliárias sobre financiamento de **terreno + construção pela Caixa**.
+Instagram **Construção Financiada** sobre financiamento de **terreno + construção pela Caixa**.
+Marca independente: **nunca** mencionar RRE (RRE Imóveis, RRE Soluções Imobiliárias ou qualquer empresa do grupo) em artes, legendas, comentários ou textos.
 Objetivo: 1 post por dia, às 19h (America/Sao_Paulo), para educar o público e vender o
-"Guia Terreno + Construção" (link na bio) e a assessoria RRE.
+"Guia Terreno + Construção" (link na bio) e a assessoria especializada.
 
 ## Rotina diária (tarefa agendada)
 1. Ambiente: `pip install --break-system-packages -q weasyprint` se faltar; fontes Lora e Inter já existem no sistema.
