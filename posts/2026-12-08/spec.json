@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-08",
+ "tema": "A obra em 8 etapas",
+ "slides": [
+  {"type":"capa","kicker":"Terreno + construção","title":"Como a sua casa<br>sai do chão:","em":"8 etapas da obra.","icon":"obra","foot":"E o que o banco confere em cada uma."},
+  {"type":"obra","stage":1,"title":"Preparação e fundação","body":"Terreno limpo e marcado. A base de concreto e aço que segura a casa."},
+  {"type":"obra","stage":2,"title":"Estrutura e paredes","body":"Pilares, vigas e paredes. A casa começa a ganhar forma."},
+  {"type":"obra","stage":3,"title":"Telhado","body":"Estrutura, telhas e impermeabilização. Casa protegida da chuva."},
+  {"type":"obra","stage":4,"title":"Instalações","body":"Água, esgoto e elétrica passam por dentro das paredes, antes do reboco."},
+  {"type":"obra","stage":6,"title":"Reboco, pisos e forro","body":"Depois das portas e janelas, a casa deixa de ser tijolo aparente."},
+  {"type":"obra","stage":8,"title":"Entrega","body":"Pintura, acabamentos, área externa. Depois: habite-se e registro no cartório."},
+  {"type":"cta","title":"Em cada etapa, o banco vistoria e libera o dinheiro.","body":"No guia você vê as 8 etapas em detalhe, quanto cada uma pesa no custo e o que o banco confere.","cta":"LINK NA BIO","sub":"Salve para acompanhar a sua obra."}
+ ]
+}
