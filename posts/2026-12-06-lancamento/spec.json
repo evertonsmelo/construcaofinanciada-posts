@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-06",
+ "tema": "Lançamento do mini guia grátis",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Mini guia gratuito",
+   "title": "3 erros que<br>travam o seu",
+   "em": "financiamento.",
+   "icon": "alerta",
+   "foot": "Terreno + construção pela Caixa."
+  },
+  {
+   "type": "destaque",
+   "num": "01",
+   "kicker": "Erro 1",
+   "title": "Comprar o terreno antes de aprovar o crédito",
+   "fix": "No mini guia você vê o risco de perder o sinal e a ordem certa.",
+   "fixlabel": "Descubra:"
+  },
+  {
+   "type": "destaque",
+   "num": "02",
+   "kicker": "Erro 2",
+   "title": "Planejar só a entrada",
+   "fix": "No mini guia você vê o custo escondido que pode passar de R$ 90 mil (exemplo ilustrativo).",
+   "fixlabel": "Descubra:"
+  },
+  {
+   "type": "destaque",
+   "num": "03",
+   "kicker": "Erro 3",
+   "title": "Achar que o banco paga a obra de uma vez",
+   "fix": "No mini guia você entende como o dinheiro realmente chega.",
+   "fixlabel": "Descubra:"
+  },
+  {
+   "type": "cta",
+   "title": "Baixe grátis o mini guia.",
+   "body": "8 páginas, linguagem simples, direto ao ponto.",
+   "cta": "LINK NA BIO",
+   "sub": "Mini guia gratuito — 3 erros que travam o financiamento."
+  }
+ ]
+}

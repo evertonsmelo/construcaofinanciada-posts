@@ -31,5 +31,12 @@ Objetivo: 1 post por dia, às 19h (America/Sao_Paulo), para educar o público e 
   #terrenoeconstrucao #financiamentocaixa #construirsuacasa #casapropria #minhacasa #obra #planejamentofinanceiro #minhacasaminhavida
 - Variar o ícone da capa e o formato de um dia para o outro.
 
+## Isca gratuita (mini guia)
+- Mini guia "3 erros que travam o seu financiamento" (8 págs): `materiais/mini-guia-3-erros.pdf`, link público
+  https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf (fica na bio).
+- CTA: alterne entre "baixe grátis o mini guia no link da bio" (cerca de 1 a cada 3 posts) e "guia completo no link da bio".
+- Só use "comente GUIA" depois que este arquivo disser que a automação de comentário→DM está ativa. Status atual: **NÃO ativa**.
+- Nunca coloque o guia completo (pago) neste repositório.
+
 ## Identidade visual
 Fundo escuro #0E131A, dourado #C29A52, creme #F6F2EA; títulos Lora, texto Inter. Tudo já está em `tools/render.py`.

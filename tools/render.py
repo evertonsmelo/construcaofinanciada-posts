@@ -71,7 +71,7 @@ def slide(s, i, n):
         b = ''.join(f'<div class="step"><div>{svg(c["icon"],56)}</div><div><h3>{c["title"]}</h3><p>{c["text"]}</p></div></div>' for c in s["items"])
         return f'''<div class="s cream">{top(i,n)}<div class="box" style="top:200px"><div class="k">{s.get("kicker","")}</div>{b}</div>{sw}</div>'''
     if t == "destaque":
-        return f'''<div class="s cream">{top(i,n)}<div class="bignum">{s.get("num","")}</div><div class="box" style="top:470px"><div class="k">{s.get("kicker","")}</div><h2>{s["title"]}</h2><div class="fix"><b>Faça assim:</b> {s["fix"]}</div></div>{sw}</div>'''
+        return f'''<div class="s cream">{top(i,n)}<div class="bignum">{s.get("num","")}</div><div class="box" style="top:470px"><div class="k">{s.get("kicker","")}</div><h2>{s["title"]}</h2><div class="fix"><b>{s.get("fixlabel","Faça assim:")}</b> {s["fix"]}</div></div>{sw}</div>'''
     if t == "numero":
         note = f'<p class="note">{s["note"]}</p>' if s.get("note") else ''
         return f'''<div class="s cream">{top(i,n)}<div class="box" style="top:260px"><div class="bar"></div><div class="k">{s.get("kicker","")}</div><h2>{s["title"]}</h2><div class="big">{s["big"]}</div><p>{s.get("body","")}</p>{note}</div>{sw}</div>'''
