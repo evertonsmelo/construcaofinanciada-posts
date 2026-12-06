@@ -9,7 +9,8 @@ Objetivo: 1 post por dia, às 19h (America/Sao_Paulo), para educar o público e 
 1. Ambiente: `pip install --break-system-packages -q weasyprint` se faltar; fontes Lora e Inter já existem no sistema.
 2. Buffer: organização "My organization" (`6b148df61b96fdd2e6d749f2`), canal Instagram
    `construcaofinanciada2024` (`6b148f6c8541f09ecb5d78c3`). Liste os posts agendados (status scheduled)
-   e descubra o primeiro dia, entre amanhã e daqui a 3 dias, **sem post às 19h**. Se todos estiverem cobertos, pare e não crie nada.
+   e descubra o primeiro dia, entre amanhã e depois de amanhã, **sem post de feed às 19h**. Se os dois estiverem cobertos, pule a criação de feed e vá direto aos Stories.
+   **Limite do plano grátis do Buffer: 10 itens agendados no total (feed + Stories).** Antes de criar qualquer coisa, conte os agendados; nunca passe de 10. Prioridade: feed primeiro, Stories depois.
 3. Pegue o primeiro tema `pendente` em `pauta.md`.
 4. Escreva `posts/AAAA-MM-DD/spec.json` (ver tipos de slide em `tools/render.py`) e rode
    `python3 tools/render.py posts/AAAA-MM-DD/spec.json`. Abra 2 ou 3 PNGs gerados para conferir se nada ficou cortado ou sobreposto; ajuste o texto se precisar.
@@ -20,6 +21,15 @@ Objetivo: 1 post por dia, às 19h (America/Sao_Paulo), para educar o público e 
    imagens pelos links `https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/posts/AAAA-MM-DD/NN.png`
    (confira com curl que cada link responde 200 antes), com altText em cada imagem.
 8. Registre em `log.md`: data, tema, id do post no Buffer.
+9. **Stories do dia seguinte** (se amanhã ainda não tiver Stories agendados e houver espaço no limite):
+   escreva `stories/AAAA-MM-DD/spec.json` (tipos em `tools/story.py`) e rode `python3 tools/story.py stories/AAAA-MM-DD/spec.json`.
+   Padrão de 4 Stories por dia (se faltar espaço, crie só os que cabem, na ordem):
+   - 09:00 `mito` (afirmação do tema) → 09:05 `resposta` (MITO/VERDADE/DEPENDE + explicação curta)
+   - 13:00 `numero` ou `dica` ou `pergunta` (alternar)
+   - 20:30 `cta`: alterne mini guia grátis (link do mini guia) e chamada para o post do feed do dia ("post novo no perfil")
+   Commit/push, confira links com curl (200) e crie cada Story no Buffer com `metadata.instagram: {type: story, shouldShareToFeed: false}`,
+   `customScheduled` no horário, sem texto, com altText; no `cta` do mini guia use `metadata.instagram.link` com o link do mini guia.
+   Os temas dos Stories podem reforçar o post do feed do dia ou usar a pauta, sem marcar o tema como feito.
 
 ## Regras de conteúdo
 - Português do Brasil, linguagem simples, frases curtas. Público: quem quer construir a casa própria.
