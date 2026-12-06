@@ -38,7 +38,7 @@ p{font-size:44px;line-height:1.45;margin:0;color:#D0D4DA}
 .verdict.mito{background:#A8452F;color:#fff}
 .q{font:700 64px Lora;color:#C29A52;margin-bottom:30px}
 .btn{background:#C29A52;color:#0E131A;padding:40px 46px;font:800 44px Inter;letter-spacing:3px;margin-top:60px;text-align:center}
-.arrow{position:absolute;left:0;right:0;bottom:430px;text-align:center;font:700 34px Inter;letter-spacing:4px;color:#C29A52}
+.arrow{position:absolute;left:60px;right:60px;bottom:430px;text-align:center;font:700 30px Inter;letter-spacing:3px;color:#C29A52}
 """
 H = '<div class="hd">@CONSTRUCAOFINANCIADA2024</div>'
 
@@ -58,7 +58,7 @@ def card(st):
     if t == "pergunta":
         return f'<div class="s">{H}<div class="box" style="top:560px"><div class="q">?</div><h2>{st["title"]}</h2><p>{st.get("body","Me responda no Direct. 📩")}</p></div></div>'
     if t == "cta":
-        return f'<div class="s">{H}<div class="box" style="top:380px"><div class="bar"></div><h1>{st["title"]}</h1><p>{st.get("body","")}</p><div class="btn">{st.get("button","TOQUE NO LINK")}</div></div><div class="arrow">↓ TOQUE NO LINK ↓</div></div>'
+        return f'<div class="s">{H}<div class="box" style="top:380px"><div class="bar"></div><h1>{st["title"]}</h1><p>{st.get("body","")}</p><div class="btn">{st.get("button","TOQUE NO LINK")}</div></div><div class="arrow">↓ TOQUE NO LINK OU ACESSE PELO LINK DA BIO ↓</div></div>'
     raise ValueError("tipo desconhecido: " + t)
 
 def main(spec_path):
