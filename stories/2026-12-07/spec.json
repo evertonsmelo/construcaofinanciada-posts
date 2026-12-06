@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-07",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"O certo é comprar o terreno primeiro e pedir o financiamento depois."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Primeiro o crédito, depois o terreno.","body":"Se o banco não aprovar o crédito, ou não aceitar aquele terreno, você fica com um lote parado e sem dinheiro para a obra."},
+  {"time":"13:00","type":"dica","kicker":"Dica rápida","icon":"alerta","title":"Não pague o construtor adiantado.","body":"Na construção financiada, o dinheiro sai por etapas, após vistoria. Combine pagamentos que acompanhem o avanço da obra."},
+  {"time":"20:30","type":"cta","title":"5 erros que custam caro na sua obra.","body":"Post novo no perfil: veja os erros mais comuns de quem financia terreno + construção e como evitar cada um.","button":"VER POST NO PERFIL","arrow":"TOQUE NO @ DO PERFIL E VEJA O POST"}
+ ]
+}

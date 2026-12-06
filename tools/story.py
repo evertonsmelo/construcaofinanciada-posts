@@ -10,7 +10,7 @@ Tipos:
   resposta  verdict ("MITO"|"VERDADE"|"DEPENDE"), title, body
   numero    kicker, big, title, note
   pergunta  title, body                          (convite para responder no Direct)
-  cta       title, body, button, link             (deixa espaço para o adesivo de link no centro-baixo)
+  cta       title, body, button, link, arrow (texto do rodapé; "" remove)            (deixa espaço para o adesivo de link no centro-baixo)
 Campos extras por item (usados no agendamento, não na arte): time ("09:00"), link (URL do adesivo).
 """
 import json, os, sys, subprocess
@@ -58,7 +58,9 @@ def card(st):
     if t == "pergunta":
         return f'<div class="s">{H}<div class="box" style="top:560px"><div class="q">?</div><h2>{st["title"]}</h2><p>{st.get("body","Me responda no Direct. 📩")}</p></div></div>'
     if t == "cta":
-        return f'<div class="s">{H}<div class="box" style="top:380px"><div class="bar"></div><h1>{st["title"]}</h1><p>{st.get("body","")}</p><div class="btn">{st.get("button","TOQUE NO LINK")}</div></div><div class="arrow">↓ TOQUE NO LINK OU ACESSE PELO LINK DA BIO ↓</div></div>'
+        a = st.get("arrow", "↓ TOQUE NO LINK OU ACESSE PELO LINK DA BIO ↓")
+        arrow = f'<div class="arrow">{a}</div>' if a else ''
+        return f'<div class="s">{H}<div class="box" style="top:380px"><div class="bar"></div><h1>{st["title"]}</h1><p>{st.get("body","")}</p><div class="btn">{st.get("button","TOQUE NO LINK")}</div></div>{arrow}</div>'
     raise ValueError("tipo desconhecido: " + t)
 
 def main(spec_path):
