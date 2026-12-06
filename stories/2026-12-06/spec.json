@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-06",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"O banco libera todo o dinheiro da obra de uma vez."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"O dinheiro sai por etapas.","body":"A cada fase concluída, o banco faz uma vistoria e libera o valor daquela parte. Quem não sabe disso paga o construtor adiantado e fica sem caixa."},
+  {"time":"13:00","type":"numero","kicker":"Exemplo ilustrativo","big":"R$ 92 mil","title":"além da entrada.","note":"Cartório, ITBI, projetos, taxas, reserva e juros da obra num exemplo de terreno de R$ 150 mil + obra de R$ 350 mil."},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}
