@@ -8,3 +8,4 @@
 | 2026-12-08 | A obra em 8 etapas | 6b1496a96f7991d6c5eddbb9 |
 | 2026-12-06 12h | Lançamento do mini guia grátis | 6b149bd31c202fc1dc32ece2 |
 | 2026-12-06 09h/09h05/13h/20h30 | 4 Stories (mito obra, resposta, R$ 92 mil, CTA mini guia) | 6b14b5098f3fff7d72a6fd45, 6b14b512917a597feb759a1f, 6b14b512917a597feb759a5d, 6b14b5131c202fc1dc3e36ca |
+| 2026-12-07 09h/09h05/13h/20h30 | 4 Stories (mito terreno antes do crédito, resposta, dica construtor adiantado, CTA post 5 erros) | 6b15596a8f3fff7d72f231cc, 6b15596a1835e1e9e94d3e31, 6b15596b917a597febc0d4ed, 6b15596b8f3fff7d72f2323e |
