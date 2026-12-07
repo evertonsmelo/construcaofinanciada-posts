@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-09",
+ "tema": "Simulação não é aprovação",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Antes de comemorar",
+   "title": "Simulação<br>não é",
+   "em": "aprovação.",
+   "icon": "calc",
+   "foot": "Entenda a diferença antes de dar sinal no terreno."
+  },
+  {
+   "type": "texto",
+   "kicker": "A simulação",
+   "title": "É só uma conta.",
+   "body": [
+    "Você informa renda, valor e prazo. O sistema devolve uma parcela estimada.",
+    "Ninguém conferiu seus documentos, seu CPF nem o terreno ainda."
+   ]
+  },
+  {
+   "type": "texto",
+   "kicker": "A aprovação",
+   "title": "Vem depois da análise.",
+   "body": [
+    "O banco confere renda, documentos e histórico de crédito.",
+    "Depois avalia o terreno e o projeto da obra. Só então sai o valor aprovado."
+   ]
+  },
+  {
+   "type": "cards",
+   "kicker": "O que pode mudar o valor",
+   "items": [
+    {
+     "icon": "dinheiro",
+     "title": "Renda",
+     "text": "A renda comprovada e o seu histórico de crédito definem quanto você pode pegar."
+    },
+    {
+     "icon": "terreno",
+     "title": "Terreno",
+     "text": "A matrícula e a avaliação do terreno precisam ser aceitas pelo banco."
+    }
+   ]
+  },
+  {
+   "type": "destaque",
+   "num": "!",
+   "kicker": "O erro mais comum",
+   "title": "Dar sinal no terreno só com a simulação na mão",
+   "fix": "espere a análise de crédito antes de assumir compromisso. Se o crédito não sair, o sinal pode ficar perdido."
+  },
+  {
+   "type": "cta",
+   "title": "Simulação boa é ponto de partida, não garantia.",
+   "body": "No mini guia grátis você vê os 3 erros que mais travam o financiamento de terreno + construção.",
+   "cta": "BAIXE GRÁTIS NO LINK DA BIO",
+   "sub": "Salve e mande para quem vai construir."
+  }
+ ]
+}

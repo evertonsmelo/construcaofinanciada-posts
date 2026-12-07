@@ -10,7 +10,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 2 | A entrada não é o único dinheiro (exemplo R$ 192 mil) | número | feito 2026-12-06 |
 | 3 | 5 erros que custam caro na obra | carrossel destaque | feito 2026-12-07 |
 | 4 | A obra em 8 etapas (ilustrada) | carrossel obra | feito 2026-12-08 |
-| 5 | Simulação não é aprovação | texto + cta | pendente |
+| 5 | Simulação não é aprovação | texto + cta | feito 2026-12-09 |
 | 6 | Matrícula: a "certidão de nascimento" do terreno | texto + checklist | pendente |
 | 7 | Juros durante a obra: por que começam baixos e sobem | número | pendente |
 | 8 | Dá para usar o FGTS para construir? | pergunta frequente | pendente |
