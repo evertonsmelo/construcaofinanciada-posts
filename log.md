@@ -11,3 +11,5 @@
 | 2026-12-07 09h/09h05/13h/20h30 | 4 Stories (mito terreno antes do crédito, resposta, dica construtor adiantado, CTA post 5 erros) | 6b15596a8f3fff7d72f231cc, 6b15596a1835e1e9e94d3e31, 6b15596b917a597febc0d4ed, 6b15596b8f3fff7d72f2323e |
 | 2026-12-09 | Simulação não é aprovação | 6b16ab0fade6f29473f78bac |
 | 2026-12-08 09h/09h05/13h/20h30 | 4 Stories (mito juros na obra, resposta, pergunta fase do sonho, CTA mini guia) | 6b16ab10ade6f29473f78bf5, 6b16ab10bdbc5be186d053ac, 6b16ab110ca02bf0339f96bc, 6b16ab11ade6f29473f78c51 |
+| 2026-12-10 | Matrícula: a "certidão de nascimento" do terreno | 6b17fc65b33605d119102374 |
+| 2026-12-09 09h/09h05/13h/20h30 | 4 Stories (mito simulação garantida, resposta, número ~30% da renda, CTA post simulação) | 6b17fc66a92cff667d6577a2, 6b17fc662049c50ec11862a8, 6b17fc67039f2c689bf62c4a, 6b17fc67a92cff667d65784b |
