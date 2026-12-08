@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-10",
+ "tema": "Matrícula: a \"certidão de nascimento\" do terreno",
+ "slides": [
+  {"type": "capa", "kicker": "Antes de escolher o lote", "title": "Matrícula: a certidão de nascimento", "em": "do seu terreno.", "icon": "docs", "foot": "Sem ela em ordem, o banco não segue."},
+  {"type": "texto", "kicker": "O que é", "title": "A história completa do terreno.", "body": ["Fica no Cartório de Registro de Imóveis. Mostra quem é o dono, o tamanho, a localização e tudo o que já aconteceu com o lote.", "Contrato de compra e venda não substitui a matrícula."]},
+  {"type": "texto", "kicker": "Por que importa", "title": "O banco analisa a matrícula.", "body": ["No financiamento de terreno + construção, o lote vira a garantia do contrato.", "Se a matrícula tiver problema, o crédito pode travar, mesmo com a sua renda aprovada."]},
+  {"type": "checklist", "kicker": "Peça a certidão atualizada e confira", "title": "5 pontos da matrícula", "items": ["O vendedor é mesmo o dono registrado", "Medidas e endereço batem com o lote real", "Não há penhora, hipoteca ou outra dívida", "Não há inventário ou briga judicial pendente", "O lote é individualizado, com matrícula própria"]},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Dar sinal sem ver a matrícula atualizada", "fix": "peça a certidão de matrícula recente no cartório antes de assinar ou pagar qualquer valor. Na dúvida, mostre a um especialista."},
+  {"type": "cta", "title": "Terreno certo começa no papel.", "body": "No Guia Terreno + Construção você vê o passo a passo completo, com os documentos do terreno e o que o banco confere.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem está procurando terreno."}
+ ]
+}

@@ -11,7 +11,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 3 | 5 erros que custam caro na obra | carrossel destaque | feito 2026-12-07 |
 | 4 | A obra em 8 etapas (ilustrada) | carrossel obra | feito 2026-12-08 |
 | 5 | Simulação não é aprovação | texto + cta | feito 2026-12-09 |
-| 6 | Matrícula: a "certidão de nascimento" do terreno | texto + checklist | pendente |
+| 6 | Matrícula: a "certidão de nascimento" do terreno | texto + checklist | feito 2026-12-10 |
 | 7 | Juros durante a obra: por que começam baixos e sobem | número | pendente |
 | 8 | Dá para usar o FGTS para construir? | pergunta frequente | pendente |
 | 9 | Os 3 momentos do contrato (antes, durante, depois da obra) | carrossel cards | pendente |
