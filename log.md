@@ -13,3 +13,5 @@
 | 2026-12-08 09h/09h05/13h/20h30 | 4 Stories (mito juros na obra, resposta, pergunta fase do sonho, CTA mini guia) | 6b16ab10ade6f29473f78bf5, 6b16ab10bdbc5be186d053ac, 6b16ab110ca02bf0339f96bc, 6b16ab11ade6f29473f78c51 |
 | 2026-12-10 | Matrícula: a "certidão de nascimento" do terreno | 6b17fc65b33605d119102374 |
 | 2026-12-09 09h/09h05/13h/20h30 | 4 Stories (mito simulação garantida, resposta, número ~30% da renda, CTA post simulação) | 6b17fc66a92cff667d6577a2, 6b17fc662049c50ec11862a8, 6b17fc67039f2c689bf62c4a, 6b17fc67a92cff667d65784b |
+| 2026-12-11 | Juros durante a obra: por que começam baixos e sobem | 6b194defa6240bea01512930 |
+| 2026-12-10 09h/09h05/13h/20h30 | 4 Stories (mito contrato x matrícula, resposta, dica visitar terreno com matrícula, CTA mini guia) | 6b194df90364404755e013fc, 6b194df9458ff35f2f692309, 6b194dfaa6240bea01512d6e, 6b194dfaa6240bea01512dc0 |
