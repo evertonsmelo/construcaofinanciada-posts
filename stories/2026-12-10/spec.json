@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-10",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"O vendedor tem contrato de compra e venda, então o terreno está regularizado."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Quem manda é a matrícula.","body":"Contrato não substitui o registro em cartório. Peça a certidão de matrícula atualizada e confira o dono, as medidas e se há dívidas."},
+  {"time":"13:00","type":"dica","kicker":"Dica rápida","icon":"terreno","title":"Visite o terreno com a matrícula na mão.","body":"Confira se medidas, endereço e acesso batem com o documento. Área divergente pode travar o crédito."},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}

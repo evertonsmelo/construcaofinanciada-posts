@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-11",
+ "tema": "Juros durante a obra: por que começam baixos e sobem",
+ "slides": [
+  {"type": "capa", "kicker": "Durante a obra", "title": "Por que os juros da obra", "em": "começam baixos e sobem?", "icon": "dinheiro", "foot": "Entenda antes de montar seu orçamento."},
+  {"type": "texto", "kicker": "A regra", "title": "Você paga juros só sobre o que já foi liberado.", "body": ["O dinheiro da obra sai por etapas, depois de cada vistoria.", "Durante a construção, os juros são calculados sobre o valor já liberado, e não sobre o total do contrato."]},
+  {"type": "numero", "kicker": "Início da obra · exemplo ilustrativo", "title": "Liberado na 1ª etapa:", "big": "R$ 25 mil", "body": "Os juros incidem só sobre esse valor. Por isso o começo pesa menos no bolso.", "note": "Valores ilustrativos. Cada contrato tem suas condições."},
+  {"type": "numero", "kicker": "Fim da obra · mesmo exemplo", "title": "Liberado no total:", "big": "R$ 200 mil", "body": "Agora os juros incidem sobre um saldo 8 vezes maior. O valor pago na fase de obra cresce junto.", "note": "Valores ilustrativos. Cada contrato tem suas condições."},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Planejar o mês só com o primeiro boleto", "fix": "conte que o valor sobe a cada etapa liberada e deixe folga no orçamento até a obra terminar."},
+  {"type": "texto", "kicker": "Depois da obra", "title": "Casa pronta: começam as parcelas.", "body": ["Aí entra a amortização, com prazo que pode chegar a 35 anos, conforme as regras vigentes.", "Obra no prazo também é economia: menos meses pagando só juros."]},
+  {"type": "cta", "title": "Coloque os juros da obra no planejamento.", "body": "No Guia Terreno + Construção você vê cada fase do contrato e como se organizar em cada uma.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem vai construir."}
+ ]
+}
