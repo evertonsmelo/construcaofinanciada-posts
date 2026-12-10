@@ -15,3 +15,5 @@
 | 2026-12-09 09h/09h05/13h/20h30 | 4 Stories (mito simulação garantida, resposta, número ~30% da renda, CTA post simulação) | 6b17fc66a92cff667d6577a2, 6b17fc662049c50ec11862a8, 6b17fc67039f2c689bf62c4a, 6b17fc67a92cff667d65784b |
 | 2026-12-11 | Juros durante a obra: por que começam baixos e sobem | 6b194defa6240bea01512930 |
 | 2026-12-10 09h/09h05/13h/20h30 | 4 Stories (mito contrato x matrícula, resposta, dica visitar terreno com matrícula, CTA mini guia) | 6b194df90364404755e013fc, 6b194df9458ff35f2f692309, 6b194dfaa6240bea01512d6e, 6b194dfaa6240bea01512dc0 |
+| 2026-12-12 | Dá para usar o FGTS para construir? | 6b1a9f8133a385d016c891b2 |
+| 2026-12-11 09h/09h05/13h/20h30 | 4 Stories (mito parcela cheia na obra, resposta, pergunta quanto paga na obra, CTA post juros da obra) | 6b1a9f7268b364e9a61e621d, 6b1a9f82ad6453089ef7ae7c, 6b1a9f82649fb3970ee8f547, 6b1a9f840cf73148a378d626 |
