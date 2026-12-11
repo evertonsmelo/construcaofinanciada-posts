@@ -14,7 +14,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 6 | Matrícula: a "certidão de nascimento" do terreno | texto + checklist | feito 2026-12-10 |
 | 7 | Juros durante a obra: por que começam baixos e sobem | número | feito 2026-12-11 |
 | 8 | Dá para usar o FGTS para construir? | pergunta frequente | feito 2026-12-12 |
-| 9 | Os 3 momentos do contrato (antes, durante, depois da obra) | carrossel cards | pendente |
+| 9 | Os 3 momentos do contrato (antes, durante, depois da obra) | carrossel cards | feito 2026-12-13 |
 | 10 | Checklist: 10 coisas para conferir antes de dar sinal no terreno | checklist | pendente |
 | 11 | Como o banco libera o dinheiro da obra (ciclo da vistoria) | carrossel cards | pendente |
 | 12 | Já tenho terreno: como funciona construir no terreno próprio | texto | pendente |

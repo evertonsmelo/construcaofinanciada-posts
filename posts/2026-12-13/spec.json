@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-13",
+ "tema": "Os 3 momentos do contrato (antes, durante, depois da obra)",
+ "slides": [
+  {"type": "capa", "kicker": "Entenda o caminho", "title": "Os 3 momentos", "em": "do seu contrato.", "icon": "contrato", "foot": "Antes, durante e depois da obra."},
+  {"type": "texto", "kicker": "Por que isso importa", "title": "Cada fase tem um custo diferente.", "body": ["Quem entende as 3 fases monta um orçamento realista.", "Quem não entende leva susto com o boleto no meio do caminho."]},
+  {"type": "cards", "kicker": "Momento 1 · Antes da obra", "items": [
+    {"icon": "docs", "title": "Análise e documentos", "text": "Banco avalia sua renda, o terreno e o projeto."},
+    {"icon": "contrato", "title": "Assinatura e registro", "text": "Contrato assinado e registrado em cartório. A obra só começa depois."}
+  ]},
+  {"type": "cards", "kicker": "Momento 2 · Durante a obra", "items": [
+    {"icon": "obra", "title": "Liberação por etapas", "text": "O dinheiro sai aos poucos, depois de cada vistoria."},
+    {"icon": "dinheiro", "title": "Juros sobre o liberado", "text": "Você paga juros só sobre o valor que já saiu. Começa menor e sobe."}
+  ]},
+  {"type": "cards", "kicker": "Momento 3 · Depois da obra", "items": [
+    {"icon": "chaves", "title": "Fim da obra e averbação", "text": "Casa pronta e registrada no papel."},
+    {"icon": "calc", "title": "Parcelas do financiamento", "text": "Começa a amortização, com prazo que pode chegar a 35 anos."}
+  ]},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Planejar só o momento 1", "fix": "monte o orçamento das 3 fases, incluindo aluguel e juros durante a obra, se for o seu caso."},
+  {"type": "cta", "title": "Quer o passo a passo de cada fase?", "body": "O Guia Terreno + Construção explica do primeiro documento até a chave na mão.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem quer construir."}
+ ]
+}

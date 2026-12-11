@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-12",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Tenho saldo no FGTS, então posso usar na construção da casa com certeza."},
+  {"time":"09:05","type":"resposta","verdict":"DEPENDE","title":"Ter saldo não basta.","body":"Você e o imóvel precisam atender às regras vigentes, como tempo de trabalho com FGTS e não ter outro financiamento ativo no SFH."},
+  {"time":"13:00","type":"numero","kicker":"Número do dia","big":"3 anos","title":"de trabalho com FGTS, somando todos os empregos.","note":"É uma das regras que costumam ser exigidas. Confira as regras vigentes."},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}
