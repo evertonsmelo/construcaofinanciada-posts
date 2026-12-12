@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-14",
+ "tema": "Checklist: 10 coisas para conferir antes de dar sinal no terreno",
+ "slides": [
+  {"type": "capa", "kicker": "Checklist do terreno", "title": "Antes de dar sinal,", "em": "confira estas 10 coisas.", "icon": "terreno", "foot": "Salve para usar na hora da compra."},
+  {"type": "texto", "kicker": "Por que conferir antes", "title": "Sinal dado às pressas pode virar dinheiro perdido.", "body": ["O banco analisa o terreno antes de aprovar o financiamento.", "Se o terreno tiver problema, o crédito trava e o sinal fica em risco."]},
+  {"type": "checklist", "kicker": "Documentos · 1 a 5", "title": "No papel:", "items": ["Matrícula atualizada, no nome de quem está vendendo", "Certidão de ônus: sem penhora, hipoteca ou bloqueio", "Todos os donos (e cônjuges) vão assinar a venda", "IPTU em dia, com certidão negativa da prefeitura", "Área e medidas batem com a matrícula"]},
+  {"type": "checklist", "kicker": "Terreno · 6 a 10", "title": "No local:", "items": ["A prefeitura permite construir casa ali", "Rua com acesso, água e energia", "Fora de área de risco ou de preservação", "Desnível que não estoure o orçamento da obra", "Certidões do vendedor sem ações ou dívidas"]},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Pagar o sinal antes de tudo isso", "fix": "confira os documentos primeiro e deixe por escrito que o sinal volta se o financiamento não for aprovado."},
+  {"type": "cta", "title": "Quer comprar o terreno com segurança?", "body": "O Guia Terreno + Construção mostra o que conferir em cada etapa, do terreno à chave na mão.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem está procurando terreno."}
+ ]
+}

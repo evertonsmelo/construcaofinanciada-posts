@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-13",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Assinei o contrato do financiamento, então a obra já pode começar no dia seguinte."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Primeiro vem o registro.","body":"O contrato precisa ser registrado em cartório. Só depois a obra começa, e o dinheiro sai por etapas, após cada vistoria."},
+  {"time":"13:00","type":"dica","kicker":"Dica do dia","title":"Faça o orçamento das 3 fases.","body":"Antes, durante e depois da obra. Inclua juros da obra e aluguel, se for o seu caso.","icon":"calc"},
+  {"time":"20:30","type":"cta","title":"Os 3 momentos do seu contrato.","body":"Post novo no perfil: antes, durante e depois da obra.","button":"VER POST NO PERFIL","arrow":"TOQUE NO @ DO PERFIL E VEJA O POST"}
+ ]
+}
