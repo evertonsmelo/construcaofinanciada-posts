@@ -19,3 +19,5 @@
 | 2026-12-11 09h/09h05/13h/20h30 | 4 Stories (mito parcela cheia na obra, resposta, pergunta quanto paga na obra, CTA post juros da obra) | 6b1a9f7268b364e9a61e621d, 6b1a9f82ad6453089ef7ae7c, 6b1a9f82649fb3970ee8f547, 6b1a9f840cf73148a378d626 |
 | 2026-12-13 | Os 3 momentos do contrato (antes, durante, depois da obra) | 6b1bf0ea507ffda8276a56d1 |
 | 2026-12-12 09h/09h05/13h/20h30 | 4 Stories (mito saldo FGTS garante uso, resposta DEPENDE, número 3 anos de FGTS, CTA mini guia) | 6b1bf0f443afa77c5339c6dc, 6b1bf0f5507ffda8276a5728, 6b1bf0f5507ffda8276a572b, 6b1bf0f63cb2c55640dd3896 |
+| 2026-12-14 | Checklist: 10 coisas para conferir antes de dar sinal no terreno | 6b1d428df30f22d706c701ec |
+| 2026-12-13 09h/09h05/13h/20h30 | 4 Stories (mito obra logo após assinar, resposta MITO registro, dica orçamento 3 fases, CTA post 3 momentos) | 6b1d4299eb81417f370b6f46, 6b1d42996424bceeb2180ec4, 6b1d429af30f22d706c70521, 6b1d429abc9ba00e32672db4 |
