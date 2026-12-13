@@ -21,3 +21,5 @@
 | 2026-12-12 09h/09h05/13h/20h30 | 4 Stories (mito saldo FGTS garante uso, resposta DEPENDE, número 3 anos de FGTS, CTA mini guia) | 6b1bf0f443afa77c5339c6dc, 6b1bf0f5507ffda8276a5728, 6b1bf0f5507ffda8276a572b, 6b1bf0f63cb2c55640dd3896 |
 | 2026-12-14 | Checklist: 10 coisas para conferir antes de dar sinal no terreno | 6b1d428df30f22d706c701ec |
 | 2026-12-13 09h/09h05/13h/20h30 | 4 Stories (mito obra logo após assinar, resposta MITO registro, dica orçamento 3 fases, CTA post 3 momentos) | 6b1d4299eb81417f370b6f46, 6b1d42996424bceeb2180ec4, 6b1d429af30f22d706c70521, 6b1d429abc9ba00e32672db4 |
+| 2026-12-15 | Como o banco libera o dinheiro da obra (ciclo da vistoria) | 6b1e9487cc218f1d97a543ea |
+| 2026-12-14 09h/09h05/13h/20h30 | 4 Stories (mito sinal antes dos documentos, resposta MITO, pergunta já achou o terreno, CTA mini guia) | 6b1e949474fb1334095110d6, 6b1e9494cc218f1d97a5465a, 6b1e94954e5641fbccc11f47, 6b1e9495cc218f1d97a5465b |
