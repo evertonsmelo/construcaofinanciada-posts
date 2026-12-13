@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-15",
+ "tema": "Como o banco libera o dinheiro da obra (ciclo da vistoria)",
+ "slides": [
+  {"type": "capa", "kicker": "Dinheiro da obra", "title": "O banco não paga", "em": "a obra de uma vez.", "icon": "banco", "foot": "Entenda o ciclo da vistoria."},
+  {"type": "texto", "kicker": "Como funciona", "title": "O dinheiro sai por etapas.", "body": ["A cada fase concluída, o banco confere a obra.", "Só depois da vistoria ele libera a próxima parte do valor."]},
+  {"type": "cards", "kicker": "O ciclo · parte 1", "items": [
+    {"icon": "obra", "title": "1. Você executa a etapa", "text": "Fundação, paredes, telhado... conforme o cronograma aprovado."},
+    {"icon": "docs", "title": "2. Pede a medição", "text": "Você solicita a vistoria da etapa concluída."}
+  ]},
+  {"type": "cards", "kicker": "O ciclo · parte 2", "items": [
+    {"icon": "projeto", "title": "3. Engenheiro vistoria", "text": "Ele confere se o que foi feito bate com o projeto e o cronograma."},
+    {"icon": "dinheiro", "title": "4. Banco libera a parcela", "text": "O valor da etapa é liberado. E o ciclo recomeça."}
+  ]},
+  {"type": "texto", "kicker": "Atenção ao caixa", "title": "Obra atrasada, dinheiro parado.", "body": ["Se a etapa não fica pronta, a próxima liberação não sai.", "E durante a obra você paga juros sobre o valor já liberado."]},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Contar com o dinheiro antes da vistoria", "fix": "tenha uma reserva para tocar cada etapa e siga o cronograma aprovado."},
+  {"type": "cta", "title": "Evite os erros que travam o crédito.", "body": "No mini guia grátis você vê os 3 erros que mais travam o financiamento de terreno + construção.", "cta": "BAIXE GRÁTIS NO LINK DA BIO", "sub": "Salve e mande para quem vai construir."}
+ ]
+}

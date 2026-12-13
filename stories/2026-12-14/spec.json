@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-14",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Achei o terreno ideal. Posso dar o sinal agora e ver a documentação depois."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Documentos primeiro.","body":"O banco analisa o terreno antes de aprovar. Confira matrícula e certidões antes do sinal e deixe por escrito que ele volta se o crédito não sair."},
+  {"time":"13:00","type":"pergunta","title":"Você já encontrou o seu terreno?","body":"Responde aqui: ainda procurando, já achei ou já comprei? Me conta no Direct."},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}
