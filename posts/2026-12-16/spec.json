@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-16",
+ "tema": "Já tenho terreno: como funciona construir no terreno próprio",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Terreno próprio",
+   "title": "Já tem o terreno?",
+   "em": "Dá para financiar a obra.",
+   "icon": "projeto",
+   "foot": "Veja como funciona."
+  },
+  {
+   "type": "texto",
+   "kicker": "A modalidade",
+   "title": "Construção em terreno próprio.",
+   "body": [
+    "Você já tem o terreno e financia a construção da casa.",
+    "Um engenheiro avalia o terreno e o projeto. Depois, o dinheiro da obra sai por etapas, após cada vistoria."
+   ]
+  },
+  {
+   "type": "checklist",
+   "kicker": "Primeiro passo",
+   "title": "O terreno precisa estar em ordem",
+   "items": [
+    "Quitado e no seu nome na matrícula",
+    "Sem ônus ou pendências registradas",
+    "IPTU em dia",
+    "Em área onde a prefeitura permite casa"
+   ]
+  },
+  {
+   "type": "cards",
+   "kicker": "Antes de pedir o crédito",
+   "items": [
+    {
+     "icon": "projeto",
+     "title": "Projeto e alvará",
+     "text": "Projeto aprovado na prefeitura e alvará de construção."
+    },
+    {
+     "icon": "calc",
+     "title": "Orçamento e cronograma",
+     "text": "Feitos pelo responsável técnico, com as etapas da obra."
+    }
+   ]
+  },
+  {
+   "type": "texto",
+   "kicker": "Bom saber",
+   "title": "O terreno pode ajudar.",
+   "body": [
+    "Conforme a avaliação e as regras vigentes, o valor do terreno pode compor a sua parte do investimento.",
+    "Durante a obra, você paga juros sobre o valor já liberado."
+   ]
+  },
+  {
+   "type": "destaque",
+   "num": "!",
+   "kicker": "Erro comum",
+   "title": "Começar a obra antes do contrato",
+   "fix": "espere o contrato assinado e registrado. O que for feito antes pode não ser aceito no financiamento."
+  },
+  {
+   "type": "cta",
+   "title": "Do terreno às chaves, passo a passo.",
+   "body": "No Guia Terreno + Construção você vê documentos, etapas e como planejar o dinheiro da obra.",
+   "cta": "GUIA COMPLETO NO LINK DA BIO",
+   "sub": "Salve e mande para quem já tem terreno."
+  }
+ ]
+}
