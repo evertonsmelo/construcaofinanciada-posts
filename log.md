@@ -23,3 +23,5 @@
 | 2026-12-13 09h/09h05/13h/20h30 | 4 Stories (mito obra logo após assinar, resposta MITO registro, dica orçamento 3 fases, CTA post 3 momentos) | 6b1d4299eb81417f370b6f46, 6b1d42996424bceeb2180ec4, 6b1d429af30f22d706c70521, 6b1d429abc9ba00e32672db4 |
 | 2026-12-15 | Como o banco libera o dinheiro da obra (ciclo da vistoria) | 6b1e9487cc218f1d97a543ea |
 | 2026-12-14 09h/09h05/13h/20h30 | 4 Stories (mito sinal antes dos documentos, resposta MITO, pergunta já achou o terreno, CTA mini guia) | 6b1e949474fb1334095110d6, 6b1e9494cc218f1d97a5465a, 6b1e94954e5641fbccc11f47, 6b1e9495cc218f1d97a5465b |
+| 2026-12-16 | Já tenho terreno: como funciona construir no terreno próprio | 6b1fe595ceeb3547732ad1c2 |
+| 2026-12-15 09h/09h05/13h/20h30 | 4 Stories (mito banco paga tudo de uma vez, resposta MITO, número 4 passos do ciclo, CTA post ciclo da vistoria) | 6b1fe585b61c0e45aefdc214, 6b1fe596b61c0e45aefdc5c5, 6b1fe5978c536570682ee39b, 6b1fe597e708f23fdbd2516b |
