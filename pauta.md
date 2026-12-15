@@ -18,7 +18,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 10 | Checklist: 10 coisas para conferir antes de dar sinal no terreno | checklist | feito 2026-12-14 |
 | 11 | Como o banco libera o dinheiro da obra (ciclo da vistoria) | carrossel cards | feito 2026-12-15 |
 | 12 | Já tenho terreno: como funciona construir no terreno próprio | texto | feito 2026-12-16 |
-| 13 | Quanto da renda pode ir para a parcela (~30%) | número | pendente |
+| 13 | Quanto da renda pode ir para a parcela (~30%) | número | feito 2026-12-17 |
 | 14 | O que é o responsável técnico (RT) e por que escolher bem | texto | pendente |
 | 15 | Alvará e projeto aprovado: sem isso o banco não libera | texto | pendente |
 | 16 | Orçamento "para caber" vira obra parada | destaque | pendente |

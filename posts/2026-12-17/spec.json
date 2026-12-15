@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-17",
+ "tema": "Quanto da renda pode ir para a parcela (~30%)",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Renda e parcela",
+   "title": "Quanto da sua renda",
+   "em": "pode virar parcela?",
+   "icon": "calc",
+   "foot": "A conta que o banco faz primeiro."
+  },
+  {
+   "type": "texto",
+   "kicker": "A regra geral",
+   "title": "A parcela costuma ir até cerca de 30% da renda.",
+   "body": [
+    "É um limite para a prestação caber no seu mês sem apertar demais.",
+    "O percentual exato depende da análise de crédito e das regras vigentes.",
+    "Prazo maior, até 35 anos, deixa a parcela menor. Mas o total pago cresce."
+   ]
+  },
+  {
+   "type": "numero",
+   "kicker": "Exemplo ilustrativo",
+   "title": "Renda familiar de R$ 6 mil:",
+   "big": "R$ 1.800",
+   "body": "Esse seria o teto aproximado da parcela (30% de R$ 6 mil).",
+   "note": "Valores ilustrativos. Não é promessa de aprovação."
+  },
+  {
+   "type": "cards",
+   "kicker": "O que pesa na conta",
+   "items": [
+    {
+     "icon": "dinheiro",
+     "title": "Renda comprovada",
+     "text": "Vale o que você consegue comprovar. Dá para somar a renda com cônjuge ou familiar."
+    },
+    {
+     "icon": "docs",
+     "title": "Outras dívidas",
+     "text": "Financiamentos e parcelas em aberto podem reduzir quanto sobra para a casa."
+    }
+   ]
+  },
+  {
+   "type": "destaque",
+   "num": "!",
+   "kicker": "Erro comum",
+   "title": "Esquecer o custo da fase de obra",
+   "fix": "coloque no orçamento os juros sobre o valor liberado e, muitas vezes, o aluguel no mesmo mês."
+  },
+  {
+   "type": "checklist",
+   "kicker": "Antes de simular",
+   "title": "Organize a sua renda",
+   "items": [
+    "Some todas as rendas que dá para comprovar",
+    "Liste as parcelas que você já paga",
+    "Quite ou reduza dívidas pequenas",
+    "Deixe uma folga no mês para imprevistos"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Faça a conta antes de escolher o terreno.",
+   "body": "No Guia Terreno + Construção você vê como planejar renda, parcela e cada fase do contrato.",
+   "cta": "GUIA COMPLETO NO LINK DA BIO",
+   "sub": "Salve e mande para quem vai financiar junto."
+  }
+ ]
+}

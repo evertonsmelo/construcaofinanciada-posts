@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-16",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Já tenho terreno, então não preciso de financiamento para construir."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Dá para financiar a obra.","body":"Na modalidade Construção em Terreno Próprio, você entra com o terreno e financia a construção. O dinheiro sai por etapas, após cada vistoria."},
+  {"time":"13:00","type":"dica","kicker":"Dica rápida","title":"Confira a matrícula do seu terreno.","body":"Ele precisa estar quitado, no seu nome e sem ônus antes de pedir o crédito da obra.","icon":"terreno"},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}
