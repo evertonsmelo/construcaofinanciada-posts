@@ -25,3 +25,5 @@
 | 2026-12-14 09h/09h05/13h/20h30 | 4 Stories (mito sinal antes dos documentos, resposta MITO, pergunta já achou o terreno, CTA mini guia) | 6b1e949474fb1334095110d6, 6b1e9494cc218f1d97a5465a, 6b1e94954e5641fbccc11f47, 6b1e9495cc218f1d97a5465b |
 | 2026-12-16 | Já tenho terreno: como funciona construir no terreno próprio | 6b1fe595ceeb3547732ad1c2 |
 | 2026-12-15 09h/09h05/13h/20h30 | 4 Stories (mito banco paga tudo de uma vez, resposta MITO, número 4 passos do ciclo, CTA post ciclo da vistoria) | 6b1fe585b61c0e45aefdc214, 6b1fe596b61c0e45aefdc5c5, 6b1fe5978c536570682ee39b, 6b1fe597e708f23fdbd2516b |
+| 2026-12-17 | Quanto da renda pode ir para a parcela (~30%) | 6b21370ee1a1ca8c1a92755c |
+| 2026-12-16 09h/09h05/13h/20h30 | 4 Stories (mito terreno dispensa financiamento, resposta MITO, dica matrícula do terreno, CTA mini guia) | 6b213719aa2253115b70f446, 6b21371a9bfeeb7aabaf2d8b, 6b21371aaa2253115b70f449, 6b21371bca9abb0f9ab81999 |
