@@ -27,3 +27,5 @@
 | 2026-12-15 09h/09h05/13h/20h30 | 4 Stories (mito banco paga tudo de uma vez, resposta MITO, número 4 passos do ciclo, CTA post ciclo da vistoria) | 6b1fe585b61c0e45aefdc214, 6b1fe596b61c0e45aefdc5c5, 6b1fe5978c536570682ee39b, 6b1fe597e708f23fdbd2516b |
 | 2026-12-17 | Quanto da renda pode ir para a parcela (~30%) | 6b21370ee1a1ca8c1a92755c |
 | 2026-12-16 09h/09h05/13h/20h30 | 4 Stories (mito terreno dispensa financiamento, resposta MITO, dica matrícula do terreno, CTA mini guia) | 6b213719aa2253115b70f446, 6b21371a9bfeeb7aabaf2d8b, 6b21371aaa2253115b70f449, 6b21371bca9abb0f9ab81999 |
+| 2026-12-18 | O que é o responsável técnico (RT) e por que escolher bem | 6b22886a7d3720de8c27beec |
+| 2026-12-17 09h/09h05/13h/20h30 | 4 Stories (mito parcela sem limite, resposta MITO teto ~30%, pergunta financiar sozinho ou com alguém, CTA post renda e parcela) | 6b228875ef06ad34b8065c45, 6b2288757d3720de8c27bf3b, 6b228875e07f82e05c47a22e, 6b228876ef06ad34b8065c49 |
