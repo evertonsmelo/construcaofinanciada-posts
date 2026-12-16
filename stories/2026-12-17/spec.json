@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-17",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Quanto maior a minha renda, maior pode ser a parcela, sem limite."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Existe um teto.","body":"A parcela costuma ir até cerca de 30% da renda. O percentual exato depende da análise de crédito e das regras vigentes."},
+  {"time":"13:00","type":"pergunta","title":"Você vai financiar sozinho ou com alguém?","body":"Responda no Direct. Dá para somar a renda com cônjuge ou familiar."},
+  {"time":"20:30","type":"cta","title":"Quanto da renda pode virar parcela.","body":"Post novo no perfil: a conta que o banco faz primeiro.","button":"VER POST NO PERFIL","arrow":"TOQUE NO @ DO PERFIL E VEJA O POST"}
+ ]
+}

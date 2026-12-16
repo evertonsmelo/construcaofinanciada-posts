@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-18",
+ "tema": "O que é o responsável técnico (RT) e por que escolher bem",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Responsável técnico",
+   "title": "Quem assina a sua obra",
+   "em": "importa mais do que parece.",
+   "icon": "ferramentas",
+   "foot": "O papel do RT no financiamento."
+  },
+  {
+   "type": "texto",
+   "kicker": "O que é o RT",
+   "title": "O profissional que responde pela obra.",
+   "body": [
+    "É o engenheiro ou arquiteto que assina o projeto e acompanha a execução, com registro no conselho (ART ou RRT).",
+    "No financiamento, é ele quem garante que a obra segue o projeto aprovado e o cronograma."
+   ]
+  },
+  {
+   "type": "cards",
+   "kicker": "Onde o RT faz diferença",
+   "items": [
+    {
+     "icon": "projeto",
+     "title": "Projeto e orçamento",
+     "text": "Projeto aprovado, orçamento realista e cronograma que conversa com as etapas da obra."
+    },
+    {
+     "icon": "obra",
+     "title": "Etapas e vistorias",
+     "text": "Obra executada como no projeto. Assim cada vistoria passa e o dinheiro da próxima etapa é liberado."
+    }
+   ]
+  },
+  {
+   "type": "destaque",
+   "num": "!",
+   "kicker": "Erro comum",
+   "title": "Escolher só pelo preço mais baixo",
+   "fix": "um orçamento \"enxuto demais\" ou um cronograma irreal pode travar a liberação e parar a obra no meio."
+  },
+  {
+   "type": "checklist",
+   "kicker": "Antes de contratar",
+   "title": "Pergunte ao RT",
+   "items": [
+    "Tem registro ativo no conselho?",
+    "Já fez obras com financiamento bancário?",
+    "Quem acompanha a obra no dia a dia?",
+    "Posso ver obras e clientes anteriores?"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Escolha o RT antes de fechar o orçamento.",
+   "body": "No mini guia grátis você vê 3 erros que travam o financiamento, e como evitar cada um.",
+   "cta": "BAIXE GRÁTIS O MINI GUIA NO LINK DA BIO",
+   "sub": "Salve e mande para quem vai construir."
+  }
+ ]
+}
