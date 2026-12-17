@@ -20,7 +20,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 12 | Já tenho terreno: como funciona construir no terreno próprio | texto | feito 2026-12-16 |
 | 13 | Quanto da renda pode ir para a parcela (~30%) | número | feito 2026-12-17 |
 | 14 | O que é o responsável técnico (RT) e por que escolher bem | texto | feito 2026-12-18 |
-| 15 | Alvará e projeto aprovado: sem isso o banco não libera | texto | pendente |
+| 15 | Alvará e projeto aprovado: sem isso o banco não libera | texto | feito 2026-12-19 |
 | 16 | Orçamento "para caber" vira obra parada | destaque | pendente |
 | 17 | Reserva para imprevistos: 10% a 15% da obra | número | pendente |
 | 18 | Sinais de alerta no terreno (contrato de gaveta, inventário, área divergente) | carrossel destaque | pendente |

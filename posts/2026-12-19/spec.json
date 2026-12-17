@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-19",
+ "tema": "Alvará e projeto aprovado: sem isso o banco não libera",
+ "slides": [
+  {"type": "capa", "kicker": "Antes da obra", "title": "Sem alvará e projeto aprovado,", "em": "o dinheiro não sai.", "icon": "alerta", "foot": "O papel que vem antes do tijolo."},
+  {"type": "texto", "kicker": "Por que importa", "title": "O banco financia o que está no papel.", "body": ["Na construção financiada, o banco analisa o projeto, o orçamento e o cronograma da obra.", "Sem projeto aprovado na prefeitura e alvará de construção, em regra o contrato não avança e a obra não pode começar."]},
+  {"type": "cards", "kicker": "Os dois documentos", "items": [
+    {"icon": "projeto", "title": "Projeto aprovado", "text": "A planta da casa aprovada pela prefeitura, seguindo as regras do seu município."},
+    {"icon": "contrato", "title": "Alvará de construção", "text": "A licença da prefeitura que autoriza começar a obra naquele terreno."}
+  ]},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Começar a obra antes de tudo aprovado", "fix": "espere o alvará, o contrato assinado e registrado. Obra adiantada por conta própria pode complicar a análise e a vistoria."},
+  {"type": "checklist", "kicker": "Para não travar", "title": "Organize com antecedência", "items": ["Matrícula do terreno em ordem", "Projeto feito pelo responsável técnico (com ART ou RRT)", "Protocolo de aprovação na prefeitura", "Alvará de construção emitido", "Orçamento e cronograma da obra"]},
+  {"type": "cta", "title": "Papel em dia, obra no prazo.", "body": "No Guia Terreno + Construção você vê a ordem certa de cada documento, do terreno à casa pronta.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem vai construir."}
+ ]
+}
