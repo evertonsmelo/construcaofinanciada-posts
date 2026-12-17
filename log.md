@@ -29,3 +29,5 @@
 | 2026-12-16 09h/09h05/13h/20h30 | 4 Stories (mito terreno dispensa financiamento, resposta MITO, dica matrícula do terreno, CTA mini guia) | 6b213719aa2253115b70f446, 6b21371a9bfeeb7aabaf2d8b, 6b21371aaa2253115b70f449, 6b21371bca9abb0f9ab81999 |
 | 2026-12-18 | O que é o responsável técnico (RT) e por que escolher bem | 6b22886a7d3720de8c27beec |
 | 2026-12-17 09h/09h05/13h/20h30 | 4 Stories (mito parcela sem limite, resposta MITO teto ~30%, pergunta financiar sozinho ou com alguém, CTA post renda e parcela) | 6b228875ef06ad34b8065c45, 6b2288757d3720de8c27bf3b, 6b228875e07f82e05c47a22e, 6b228876ef06ad34b8065c49 |
+| 2026-12-19 | Alvará e projeto aprovado: sem isso o banco não libera | 6b23d9ee1628344e267896cc |
+| 2026-12-18 09h/09h05/13h/20h30 | 4 Stories (mito qualquer pedreiro pode ser RT, resposta MITO, número 2 documentos da prefeitura, CTA mini guia) | 6b23d9fa3d798ec344deb074, 6b23d9fae2b8af1fb08f7294, 6b23d9fb1e8362c51a41af11, 6b23d9fbe99824726821e949 |
