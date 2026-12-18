@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-20",
+ "tema": "Orçamento \"para caber\" vira obra parada",
+ "slides": [
+  {"type": "capa", "kicker": "Orçamento da obra", "title": "Orçamento \"para&nbsp;caber\"", "em": "vira obra parada.", "icon": "dinheiro", "foot": "O erro que aparece só no meio da obra."},
+  {"type": "texto", "kicker": "Como acontece", "title": "O número é cortado para o financiamento fechar.", "body": ["Tira o acabamento da conta, aperta a mão de obra, esquece a taxa da prefeitura.", "No papel, cabe. Na obra, o dinheiro acaba antes da etapa terminar."]},
+  {"type": "texto", "kicker": "Por que trava", "title": "O banco libera por etapa, não por boa vontade.", "body": ["O dinheiro sai depois de cada vistoria, conforme o que foi executado.", "Se a etapa não fica pronta porque faltou dinheiro seu, a próxima liberação também espera."]},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Montar o orçamento pelo valor que você quer pagar", "fix": "monte pelo que a obra custa de verdade, com o responsável técnico. Depois veja quanto pode ser financiado e quanto sai do seu bolso."},
+  {"type": "checklist", "kicker": "Orçamento realista", "title": "Confira se entrou na conta", "items": ["Material e mão de obra de todas as etapas", "Acabamento (piso, louças, pintura)", "Taxas, projeto e documentos", "Juros durante a obra", "Reserva para imprevistos"]},
+  {"type": "cta", "title": "Orçamento honesto, obra que termina.", "body": "No Guia Terreno + Construção você vê como montar o orçamento e o cronograma sem surpresas.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem vai construir."}
+ ]
+}
