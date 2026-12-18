@@ -31,3 +31,5 @@
 | 2026-12-17 09h/09h05/13h/20h30 | 4 Stories (mito parcela sem limite, resposta MITO teto ~30%, pergunta financiar sozinho ou com alguém, CTA post renda e parcela) | 6b228875ef06ad34b8065c45, 6b2288757d3720de8c27bf3b, 6b228875e07f82e05c47a22e, 6b228876ef06ad34b8065c49 |
 | 2026-12-19 | Alvará e projeto aprovado: sem isso o banco não libera | 6b23d9ee1628344e267896cc |
 | 2026-12-18 09h/09h05/13h/20h30 | 4 Stories (mito qualquer pedreiro pode ser RT, resposta MITO, número 2 documentos da prefeitura, CTA mini guia) | 6b23d9fa3d798ec344deb074, 6b23d9fae2b8af1fb08f7294, 6b23d9fb1e8362c51a41af11, 6b23d9fbe99824726821e949 |
+| 2026-12-20 | Orçamento "para caber" vira obra parada | 6b252b7e3eb12fc3b6f1df73 |
+| 2026-12-19 09h/09h05/13h/20h30 | 4 Stories (mito alvará depois, resposta MITO, dica prazo da prefeitura, CTA post alvará) | 6b252b88170ef80f0f218fe0, 6b252b8960466eaf3e720f7d, 6b252b893eb12fc3b6f1e445, 6b252b8a3eb12fc3b6f1e446 |
