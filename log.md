@@ -33,3 +33,5 @@
 | 2026-12-18 09h/09h05/13h/20h30 | 4 Stories (mito qualquer pedreiro pode ser RT, resposta MITO, número 2 documentos da prefeitura, CTA mini guia) | 6b23d9fa3d798ec344deb074, 6b23d9fae2b8af1fb08f7294, 6b23d9fb1e8362c51a41af11, 6b23d9fbe99824726821e949 |
 | 2026-12-20 | Orçamento "para caber" vira obra parada | 6b252b7e3eb12fc3b6f1df73 |
 | 2026-12-19 09h/09h05/13h/20h30 | 4 Stories (mito alvará depois, resposta MITO, dica prazo da prefeitura, CTA post alvará) | 6b252b88170ef80f0f218fe0, 6b252b8960466eaf3e720f7d, 6b252b893eb12fc3b6f1e445, 6b252b8a3eb12fc3b6f1e446 |
+| 2026-12-21 | Reserva para imprevistos: 10% a 15% da obra | 6b267d2326775268ff4fc443 |
+| 2026-12-20 09h/09h05/13h/20h30 | 4 Stories (mito orçamento que cabe garante a obra, resposta MITO, pergunta orçamento tem acabamento e taxas, CTA mini guia) | 6b267d2f4d1fecd24aae9631, 6b267d30b69b913abbc78ef1, 6b267d3026775268ff4fcec3, 6b267d30a35e6e409dc4705d |
