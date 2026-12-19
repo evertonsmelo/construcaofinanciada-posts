@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-21",
+ "tema": "Reserva para imprevistos: 10% a 15% da obra",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Reserva da obra",
+   "title": "Toda obra tem imprevisto.",
+   "em": "A sua tem reserva?",
+   "icon": "ferramentas",
+   "foot": "O dinheiro que evita a obra parada."
+  },
+  {
+   "type": "texto",
+   "kicker": "Por que ter reserva",
+   "title": "O orçamento é uma previsão, não uma garantia.",
+   "body": [
+    "Chuva que atrasa, material que sobe de preço, um ajuste no solo ou no projeto.",
+    "O banco libera o dinheiro por etapas, após cada vistoria. O que fugir do orçamento sai do seu bolso."
+   ]
+  },
+  {
+   "type": "numero",
+   "kicker": "Exemplo ilustrativo",
+   "title": "Quanto separar:",
+   "big": "10% a 15%",
+   "body": "Numa obra orçada em R$ 200 mil, seria uma reserva de R$ 20 a 30 mil, guardada à parte.",
+   "note": "Valores ilustrativos. Cada obra tem a sua conta."
+  },
+  {
+   "type": "cards",
+   "kicker": "Onde costuma pesar",
+   "items": [
+    {
+     "icon": "obra",
+     "title": "Fundação e solo",
+     "text": "O terreno pode pedir mais serviço do que o previsto."
+    },
+    {
+     "icon": "dinheiro",
+     "title": "Preço e prazo",
+     "text": "Material pode subir. E atraso aumenta os juros pagos sobre o valor liberado."
+    }
+   ]
+  },
+  {
+   "type": "destaque",
+   "num": "!",
+   "kicker": "Erro comum",
+   "title": "Usar a reserva para trocar o acabamento",
+   "fix": "a reserva é para o imprevisto. Upgrade de piso ou louça entra no orçamento desde o começo, ou fica para depois."
+  },
+  {
+   "type": "checklist",
+   "kicker": "Como montar",
+   "title": "Sua reserva em 4 passos",
+   "items": [
+    "Calcule de 10% a 15% do valor da obra",
+    "Guarde em conta separada",
+    "Só use com o aval do responsável técnico",
+    "Anote cada gasto fora do orçamento"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Reserva guardada, obra que termina.",
+   "body": "Baixe grátis o mini guia \"3 erros que travam o seu financiamento\".",
+   "cta": "MINI GUIA GRÁTIS NO LINK DA BIO",
+   "sub": "Salve e mande para quem vai construir."
+  }
+ ]
+}

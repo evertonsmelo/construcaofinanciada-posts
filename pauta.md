@@ -22,7 +22,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 14 | O que é o responsável técnico (RT) e por que escolher bem | texto | feito 2026-12-18 |
 | 15 | Alvará e projeto aprovado: sem isso o banco não libera | texto | feito 2026-12-19 |
 | 16 | Orçamento "para caber" vira obra parada | destaque | feito 2026-12-20 |
-| 17 | Reserva para imprevistos: 10% a 15% da obra | número | pendente |
+| 17 | Reserva para imprevistos: 10% a 15% da obra | número | feito 2026-12-21 |
 | 18 | Sinais de alerta no terreno (contrato de gaveta, inventário, área divergente) | carrossel destaque | pendente |
 | 19 | Para onde vai o dinheiro da obra (fatias por etapa) | carrossel obra | pendente |
 | 20 | Atraso na obra: quanto custa cada mês a mais | número | pendente |

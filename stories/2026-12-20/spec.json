@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-20",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Se o orçamento couber no financiamento, a obra está garantida até o fim."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Orçamento cortado para caber trava a obra.","body":"O dinheiro sai por etapa, após vistoria. Se faltar a sua parte, a próxima liberação espera."},
+  {"time":"13:00","type":"pergunta","title":"O seu orçamento tem acabamento e taxas?","body":"Responda no Direct: sim, ainda não ou nem fiz orçamento?"},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}
