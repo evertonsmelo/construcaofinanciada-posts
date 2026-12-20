@@ -23,7 +23,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 15 | Alvará e projeto aprovado: sem isso o banco não libera | texto | feito 2026-12-19 |
 | 16 | Orçamento "para caber" vira obra parada | destaque | feito 2026-12-20 |
 | 17 | Reserva para imprevistos: 10% a 15% da obra | número | feito 2026-12-21 |
-| 18 | Sinais de alerta no terreno (contrato de gaveta, inventário, área divergente) | carrossel destaque | pendente |
+| 18 | Sinais de alerta no terreno (contrato de gaveta, inventário, área divergente) | carrossel destaque | feito 2026-12-22 |
 | 19 | Para onde vai o dinheiro da obra (fatias por etapa) | carrossel obra | pendente |
 | 20 | Atraso na obra: quanto custa cada mês a mais | número | pendente |
 | 21 | Não pague o construtor adiantado | destaque | pendente |
