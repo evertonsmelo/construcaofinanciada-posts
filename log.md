@@ -35,3 +35,5 @@
 | 2026-12-19 09h/09h05/13h/20h30 | 4 Stories (mito alvará depois, resposta MITO, dica prazo da prefeitura, CTA post alvará) | 6b252b88170ef80f0f218fe0, 6b252b8960466eaf3e720f7d, 6b252b893eb12fc3b6f1e445, 6b252b8a3eb12fc3b6f1e446 |
 | 2026-12-21 | Reserva para imprevistos: 10% a 15% da obra | 6b267d2326775268ff4fc443 |
 | 2026-12-20 09h/09h05/13h/20h30 | 4 Stories (mito orçamento que cabe garante a obra, resposta MITO, pergunta orçamento tem acabamento e taxas, CTA mini guia) | 6b267d2f4d1fecd24aae9631, 6b267d30b69b913abbc78ef1, 6b267d3026775268ff4fcec3, 6b267d30a35e6e409dc4705d |
+| 2026-12-22 | Sinais de alerta no terreno (contrato de gaveta, inventário, área divergente) | 6b27ce80544619e1600a5f63 |
+| 2026-12-21 09h/09h05/13h/20h30 | 4 Stories (mito orçamento bem feito dispensa reserva, resposta MITO, número 10% a 15%, CTA post reserva) | 6b27ce8a8853afb10b30ab57, 6b27ce8acdca2b4c2a851ea7, 6b27ce8b8853afb10b30ab59, 6b27ce8b8853afb10b30ab5a |
