@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-23",
+ "tema": "Para onde vai o dinheiro da obra (fatias por etapa)",
+ "slides": [
+  {"type":"capa","kicker":"Custo da obra","title":"Para onde vai","em":"o dinheiro da obra?","icon":"dinheiro","foot":"Exemplo ilustrativo, etapa por etapa."},
+  {"type":"obra","stage":1,"title":"Fundação: 15%","body":"Numa obra de R$ 200 mil, seriam R$ 30 mil. É a parte que ninguém vê e que segura a casa toda.<br><span class=\"note\">Exemplo ilustrativo. Varia com o solo e o projeto.</span>"},
+  {"type":"obra","stage":2,"title":"Estrutura e paredes: 25%","body":"Seriam R$ 50 mil. Pilares, vigas e paredes: uma das maiores fatias.<br><span class=\"note\">Exemplo ilustrativo.</span>"},
+  {"type":"obra","stage":3,"title":"Telhado: 10%","body":"Seriam R$ 20 mil. Estrutura, telhas e impermeabilização.<br><span class=\"note\">Exemplo ilustrativo. O tipo de telhado muda a conta.</span>"},
+  {"type":"obra","stage":4,"title":"Instalações: 15%","body":"Seriam R$ 30 mil. Água, esgoto e elétrica, antes de fechar as paredes.<br><span class=\"note\">Exemplo ilustrativo.</span>"},
+  {"type":"obra","stage":6,"title":"Esquadrias, reboco e pisos: 25%","body":"Seriam R$ 50 mil. É aqui que a escolha do material mais pesa.<br><span class=\"note\">Exemplo ilustrativo. Inclui portas e janelas.</span>"},
+  {"type":"obra","stage":8,"title":"Pintura e entrega: 10%","body":"Seriam R$ 20 mil. É o final da obra: não deixe faltar dinheiro aqui.<br><span class=\"note\">Exemplo ilustrativo.</span>"},
+  {"type":"cta","title":"O banco libera por etapa. O seu orçamento também precisa ser por etapa.","body":"No Guia Terreno + Construção você vê as etapas da obra em detalhe e como planejar cada uma.","cta":"GUIA COMPLETO NO LINK DA BIO","sub":"Salve para comparar com o seu orçamento."}
+ ]
+}

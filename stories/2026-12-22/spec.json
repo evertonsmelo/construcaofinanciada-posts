@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-22",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Contrato de gaveta serve para financiar o terreno."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Vale o que está na matrícula.","body":"O banco confere quem é o dono no registro do cartório. Se o vendedor não aparece lá, o processo pode travar."},
+  {"time":"13:00","type":"dica","kicker":"Dica rápida","title":"Compare a medida do lote com o papel.","body":"A área da matrícula precisa bater com o terreno real. Se não bater, pergunte no cartório como regularizar antes do sinal.","icon":"terreno"},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}
