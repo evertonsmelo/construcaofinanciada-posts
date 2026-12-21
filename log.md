@@ -37,3 +37,5 @@
 | 2026-12-20 09h/09h05/13h/20h30 | 4 Stories (mito orçamento que cabe garante a obra, resposta MITO, pergunta orçamento tem acabamento e taxas, CTA mini guia) | 6b267d2f4d1fecd24aae9631, 6b267d30b69b913abbc78ef1, 6b267d3026775268ff4fcec3, 6b267d30a35e6e409dc4705d |
 | 2026-12-22 | Sinais de alerta no terreno (contrato de gaveta, inventário, área divergente) | 6b27ce80544619e1600a5f63 |
 | 2026-12-21 09h/09h05/13h/20h30 | 4 Stories (mito orçamento bem feito dispensa reserva, resposta MITO, número 10% a 15%, CTA post reserva) | 6b27ce8a8853afb10b30ab57, 6b27ce8acdca2b4c2a851ea7, 6b27ce8b8853afb10b30ab59, 6b27ce8b8853afb10b30ab5a |
+| 2026-12-23 | Para onde vai o dinheiro da obra (fatias por etapa) | 6b291ffefecddc73fe9e3394 |
+| 2026-12-22 09h/09h05/13h/20h30 | 4 Stories (mito contrato de gaveta, resposta MITO matrícula, dica medida do lote, CTA mini guia) | 6b291feefecddc73fe9e2bae, 6b291fff3f25fd601ec202ba, 6b292000a4e740bf15885d37, 6b29200003693f131aac204e |
