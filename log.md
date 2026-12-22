@@ -39,3 +39,5 @@
 | 2026-12-21 09h/09h05/13h/20h30 | 4 Stories (mito orçamento bem feito dispensa reserva, resposta MITO, número 10% a 15%, CTA post reserva) | 6b27ce8a8853afb10b30ab57, 6b27ce8acdca2b4c2a851ea7, 6b27ce8b8853afb10b30ab59, 6b27ce8b8853afb10b30ab5a |
 | 2026-12-23 | Para onde vai o dinheiro da obra (fatias por etapa) | 6b291ffefecddc73fe9e3394 |
 | 2026-12-22 09h/09h05/13h/20h30 | 4 Stories (mito contrato de gaveta, resposta MITO matrícula, dica medida do lote, CTA mini guia) | 6b291feefecddc73fe9e2bae, 6b291fff3f25fd601ec202ba, 6b292000a4e740bf15885d37, 6b29200003693f131aac204e |
+| 2026-12-24 | Atraso na obra: quanto custa cada mês a mais | 6b2a717428707afd79d9c404 |
+| 2026-12-23 09h/09h05/13h/20h30 | 4 Stories (mito banco libera tudo no começo, resposta MITO por etapa, pergunta etapa que mais assusta, CTA post dinheiro da obra) | 6b2a717e567320170e7919ea, 6b2a717e28707afd79d9c763, 6b2a717ef8057d7efad0c989, 6b2a717f8c14d634a8664a98 |
