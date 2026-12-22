@@ -25,7 +25,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 17 | Reserva para imprevistos: 10% a 15% da obra | número | feito 2026-12-21 |
 | 18 | Sinais de alerta no terreno (contrato de gaveta, inventário, área divergente) | carrossel destaque | feito 2026-12-22 |
 | 19 | Para onde vai o dinheiro da obra (fatias por etapa) | carrossel obra | feito 2026-12-23 |
-| 20 | Atraso na obra: quanto custa cada mês a mais | número | pendente |
+| 20 | Atraso na obra: quanto custa cada mês a mais | número | feito 2026-12-24 |
 | 21 | Não pague o construtor adiantado | destaque | pendente |
 | 22 | Habite-se e averbação: o fim da obra no papel | texto | pendente |
 | 23 | Documentos do comprador: checklist | checklist | pendente |

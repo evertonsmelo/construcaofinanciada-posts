@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-24",
+ "tema": "Atraso na obra: quanto custa cada mês a mais",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Prazo da obra",
+   "title": "Cada mês de atraso",
+   "em": "tem um preço.",
+   "icon": "alerta",
+   "foot": "Faça essa conta antes de começar."
+  },
+  {
+   "type": "texto",
+   "kicker": "Por que o atraso pesa",
+   "title": "Obra parada não para a conta.",
+   "body": [
+    "Durante a obra, você paga juros sobre o valor que o banco já liberou.",
+    "E quem mora de aluguel continua pagando o aluguel até a casa ficar pronta."
+   ]
+  },
+  {
+   "type": "numero",
+   "kicker": "Exemplo ilustrativo",
+   "title": "Um mês a mais pode custar:",
+   "big": "R$ 2.700",
+   "body": "R$ 1.500 de aluguel + R$ 1.200 de juros e encargos da fase de obra.",
+   "note": "Valores ilustrativos. A sua conta depende do contrato e do valor já liberado."
+  },
+  {
+   "type": "numero",
+   "kicker": "Mesmo exemplo",
+   "title": "Seis meses de atraso:",
+   "big": "R$ 16.200",
+   "body": "Dinheiro que não vira tijolo, piso nem telhado.",
+   "note": "Exemplo ilustrativo: 6 x R$ 2.700."
+  },
+  {
+   "type": "cards",
+   "kicker": "Por que a obra atrasa",
+   "items": [
+    {
+     "icon": "dinheiro",
+     "title": "Orçamento curto",
+     "text": "Falta dinheiro para fechar a etapa e a vistoria não libera a próxima."
+    },
+    {
+     "icon": "docs",
+     "title": "Papelada",
+     "text": "Alvará, projeto ou matrícula com pendência seguram o início da obra."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "kicker": "Como evitar",
+   "title": "4 cuidados com o prazo",
+   "items": [
+    "Cronograma realista feito com o responsável técnico",
+    "Reserva de 10% a 15% para imprevistos",
+    "Alvará e projeto aprovados antes de começar",
+    "Acompanhe cada etapa e cada vistoria"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Prazo planejado, obra que termina.",
+   "body": "Baixe grátis o mini guia \"3 erros que travam o seu financiamento\".",
+   "cta": "MINI GUIA GRÁTIS NO LINK DA BIO",
+   "sub": "Salve e mande para quem vai construir."
+  }
+ ]
+}
