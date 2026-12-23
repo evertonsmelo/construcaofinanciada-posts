@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-25",
+ "tema": "Não pague o construtor adiantado",
+ "slides": [
+  {"type": "capa", "kicker": "Contrato de obra", "title": "Pagou tudo adiantado?", "em": "A obra pode parar.", "icon": "contrato", "foot": "Como pagar o construtor com segurança."},
+  {"type": "texto", "kicker": "Como o banco faz", "title": "O dinheiro sai por etapa.", "body": ["No financiamento de construção, o banco libera cada parcela depois da vistoria da etapa.", "Faz sentido pagar o construtor do mesmo jeito: pelo que já foi feito."]},
+  {"type": "destaque", "num": "01", "kicker": "Erro comum", "title": "Dar um sinal alto antes de começar.", "fix": "combine uma entrada pequena e o resto atrelado às etapas concluídas."},
+  {"type": "destaque", "num": "02", "kicker": "Erro comum", "title": "Pagar a etapa antes de ela terminar.", "fix": "pague depois de conferir a etapa pronta, de preferência após a vistoria."},
+  {"type": "destaque", "num": "03", "kicker": "Erro comum", "title": "Fechar tudo só no boca a boca.", "fix": "contrato por escrito com etapas, valores, prazos e o que entra em cada fase."},
+  {"type": "checklist", "kicker": "Antes de pagar", "title": "4 conferências", "items": ["A etapa está pronta e conferida", "O valor bate com o cronograma do contrato", "Recibo ou nota de cada pagamento", "Nada pago por etapa futura"]},
+  {"type": "cta", "title": "Pague pelo que está pronto.", "body": "Vistoria, etapas e contrato explicados no Guia Terreno + Construção.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e marque quem vai construir."}
+ ]
+}
