@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-26",
+ "tema": "Habite-se e averbação: o fim da obra no papel",
+ "slides": [
+  {"type": "capa", "kicker": "Fim da obra", "title": "A casa ficou pronta.", "em": "E no papel?", "icon": "chaves", "foot": "Habite-se e averbação, sem complicação."},
+  {"type": "texto", "kicker": "Obra pronta não basta", "title": "A casa precisa existir no papel.", "body": ["Para a prefeitura e para o cartório, só vale o que está documentado.", "Sem isso, a casa nova não aparece na matrícula do terreno."]},
+  {"type": "cards", "kicker": "Os dois documentos", "items": [
+    {"icon": "projeto", "title": "Habite-se", "text": "Emitido pela prefeitura. Confirma que a obra seguiu o projeto aprovado e pode ser ocupada."},
+    {"icon": "docs", "title": "Averbação", "text": "Feita no cartório de imóveis. Registra a construção na matrícula do terreno."}
+  ]},
+  {"type": "texto", "kicker": "Por que importa", "title": "Sem averbação, a casa fica \"invisível\".", "body": ["Vender, transmitir ou usar o imóvel como garantia fica mais difícil.", "No financiamento, a conclusão da obra costuma ser comprovada com esses documentos. Confira as regras do seu contrato."]},
+  {"type": "checklist", "kicker": "Para não travar no final", "title": "4 cuidados", "items": ["Construa conforme o projeto aprovado", "Guarde alvará, ART/RRT e notas", "Peça o habite-se assim que a obra acabar", "Leve o habite-se ao cartório para averbar"]},
+  {"type": "cta", "title": "Obra boa termina no cartório.", "body": "Todas as etapas, do terreno à averbação, no Guia Terreno + Construção.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem está construindo."}
+ ]
+}

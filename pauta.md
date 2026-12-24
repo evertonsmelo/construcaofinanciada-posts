@@ -27,7 +27,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 19 | Para onde vai o dinheiro da obra (fatias por etapa) | carrossel obra | feito 2026-12-23 |
 | 20 | Atraso na obra: quanto custa cada mês a mais | número | feito 2026-12-24 |
 | 21 | Não pague o construtor adiantado | destaque | feito 2026-12-25 |
-| 22 | Habite-se e averbação: o fim da obra no papel | texto | pendente |
+| 22 | Habite-se e averbação: o fim da obra no papel | texto | feito 2026-12-26 |
 | 23 | Documentos do comprador: checklist | checklist | pendente |
 | 24 | Documentos do vendedor do terreno: checklist | checklist | pendente |
 | 25 | Cláusula que protege seu sinal | texto | pendente |
