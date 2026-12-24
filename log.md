@@ -43,3 +43,5 @@
 | 2026-12-23 09h/09h05/13h/20h30 | 4 Stories (mito banco libera tudo no começo, resposta MITO por etapa, pergunta etapa que mais assusta, CTA post dinheiro da obra) | 6b2a717e567320170e7919ea, 6b2a717e28707afd79d9c763, 6b2a717ef8057d7efad0c989, 6b2a717f8c14d634a8664a98 |
 | 2026-12-25 | Não pague o construtor adiantado | 6b2bc3022bffa8fa055b399a |
 | 2026-12-24 09h/09h05/13h/20h30 | 4 Stories (mito atraso não custa nada, resposta MITO, número R$ 2.700 por mês ilustrativo, CTA mini guia) | 6b2bc30eeabbcce40bd2ed28, 6b2bc30fddcefce61a006420, 6b2bc30fcdc497646c7bd3f6, 6b2bc3102ab7af1bfcc7b434 |
+| 2026-12-26 | Habite-se e averbação: o fim da obra no papel | 6b2d14d2a67e7d5caa923ec0 |
+| 2026-12-25 09h/09h05/13h/20h30 | 4 Stories (mito pagar adiantado acelera a obra, resposta MITO, dica contrato por escrito, CTA post construtor) | 6b2d14de2880381f19586b6e, 6b2d14def4651c6202fa4278, 6b2d14dfcf4001168b79b8b2, 6b2d14dff4651c6202fa427b |
