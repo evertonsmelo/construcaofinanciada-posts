@@ -45,3 +45,5 @@
 | 2026-12-24 09h/09h05/13h/20h30 | 4 Stories (mito atraso não custa nada, resposta MITO, número R$ 2.700 por mês ilustrativo, CTA mini guia) | 6b2bc30eeabbcce40bd2ed28, 6b2bc30fddcefce61a006420, 6b2bc30fcdc497646c7bd3f6, 6b2bc3102ab7af1bfcc7b434 |
 | 2026-12-26 | Habite-se e averbação: o fim da obra no papel | 6b2d14d2a67e7d5caa923ec0 |
 | 2026-12-25 09h/09h05/13h/20h30 | 4 Stories (mito pagar adiantado acelera a obra, resposta MITO, dica contrato por escrito, CTA post construtor) | 6b2d14de2880381f19586b6e, 6b2d14def4651c6202fa4278, 6b2d14dfcf4001168b79b8b2, 6b2d14dff4651c6202fa427b |
+| 2026-12-27 | Documentos do comprador: checklist | 6b2e660473b72b98a4ac2606 |
+| 2026-12-26 09h/09h05/13h/20h30 | 4 Stories (mito obra pronta já está regularizada, resposta MITO habite-se e averbação, pergunta sabia o que é averbação, CTA mini guia) | 6b2e66102b0a871074cf6c29, 6b2e66112b0a871074cf6c2a, 6b2e661120526577bb577664, 6b2e661220526577bb577666 |
