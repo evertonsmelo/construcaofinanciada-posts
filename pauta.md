@@ -28,7 +28,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 20 | Atraso na obra: quanto custa cada mês a mais | número | feito 2026-12-24 |
 | 21 | Não pague o construtor adiantado | destaque | feito 2026-12-25 |
 | 22 | Habite-se e averbação: o fim da obra no papel | texto | feito 2026-12-26 |
-| 23 | Documentos do comprador: checklist | checklist | pendente |
+| 23 | Documentos do comprador: checklist | checklist | feito 2026-12-27 |
 | 24 | Documentos do vendedor do terreno: checklist | checklist | pendente |
 | 25 | Cláusula que protege seu sinal | texto | pendente |
 | 26 | Aluguel + juros da obra: planeje duas moradias | número | pendente |
@@ -38,3 +38,18 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 30 | Prazo de até 35 anos: o que muda na parcela | número | pendente |
 | 31 | Pergunte ao especialista (convite para dúvidas nos comentários) | texto + cta | pendente |
 | 32 | Glossário rápido: 6 palavras que o banco vai usar | carrossel cards | pendente |
+| 33 | Terreno à vista ou financiado junto com a obra: o que muda | texto | pendente |
+| 34 | Vistoria da obra: o que o engenheiro do banco confere | carrossel cards | pendente |
+| 35 | Cronograma físico-financeiro em linguagem simples | carrossel obra | pendente |
+| 36 | ART e RRT: o que são e quem emite | texto | pendente |
+| 37 | Escritura e registro do terreno: qual a diferença | pergunta frequente | pendente |
+| 38 | Renda informal: como se organizar antes de pedir crédito | checklist | pendente |
+| 39 | Nome limpo e score: arrume a casa antes da análise | erro + correção | pendente |
+| 40 | Taxas e custos de cartório: inclua no planejamento (exemplo ilustrativo) | número | pendente |
+| 41 | Avaliação do terreno pelo banco: por que pode vir diferente do preço | texto | pendente |
+| 42 | Terreno em loteamento: o que conferir antes de comprar | checklist | pendente |
+| 43 | Medição da etapa atrasou? O que acontece com o dinheiro | pergunta frequente | pendente |
+| 44 | Planta simples x planta complexa: impacto no orçamento | destaque | pendente |
+| 45 | Seguros do financiamento: o que eles cobrem | carrossel cards | pendente |
+| 46 | Construir para morar x construir para vender: o financiamento é para morar | texto | pendente |
+| 47 | Linha do tempo: do sonho às chaves em 10 marcos | carrossel cards | pendente |

@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-27",
+ "tema": "Documentos do comprador: checklist",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Antes de pedir o crédito",
+   "title": "Sua pasta de documentos",
+   "em": "está pronta?",
+   "icon": "docs",
+   "foot": "O checklist do comprador, sem enrolação."
+  },
+  {
+   "type": "texto",
+   "kicker": "Por que se adiantar",
+   "title": "Documento faltando atrasa tudo.",
+   "body": [
+    "A análise de crédito só anda com a documentação completa.",
+    "Separar tudo antes evita idas e vindas e documentos vencidos no meio do caminho."
+   ]
+  },
+  {
+   "type": "checklist",
+   "kicker": "Identificação",
+   "title": "Quem é você",
+   "items": [
+    "RG e CPF (ou CNH)",
+    "Certidão de nascimento ou casamento",
+    "Comprovante de residência recente",
+    "Dados do cônjuge, se for casado"
+   ]
+  },
+  {
+   "type": "cards",
+   "kicker": "Renda",
+   "items": [
+    {
+     "icon": "credito",
+     "title": "Assalariado",
+     "text": "Holerites recentes e carteira de trabalho."
+    },
+    {
+     "icon": "calc",
+     "title": "Autônomo ou empresário",
+     "text": "Declaração de Imposto de Renda e extratos bancários."
+    }
+   ]
+  },
+  {
+   "type": "texto",
+   "kicker": "Vai usar o FGTS?",
+   "title": "Inclua o extrato do FGTS.",
+   "body": [
+    "O FGTS pode entrar no financiamento se você atender às regras de uso.",
+    "Separe o extrato atualizado e a carteira de trabalho junto com os outros documentos."
+   ]
+  },
+  {
+   "type": "destaque",
+   "num": "!",
+   "kicker": "Erro comum",
+   "title": "Juntar tudo e deixar vencer.",
+   "fix": "confira a validade de certidões e comprovantes antes de entregar."
+  },
+  {
+   "type": "cta",
+   "title": "Pasta pronta, processo mais leve.",
+   "body": "Veja os 3 erros que mais travam o financiamento no mini guia gratuito.",
+   "cta": "BAIXE GRÁTIS O MINI GUIA NO LINK DA BIO",
+   "sub": "Salve este checklist. A lista exata depende do banco e do seu perfil."
+  }
+ ]
+}
