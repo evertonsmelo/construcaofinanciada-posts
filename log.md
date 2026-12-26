@@ -47,3 +47,5 @@
 | 2026-12-25 09h/09h05/13h/20h30 | 4 Stories (mito pagar adiantado acelera a obra, resposta MITO, dica contrato por escrito, CTA post construtor) | 6b2d14de2880381f19586b6e, 6b2d14def4651c6202fa4278, 6b2d14dfcf4001168b79b8b2, 6b2d14dff4651c6202fa427b |
 | 2026-12-27 | Documentos do comprador: checklist | 6b2e660473b72b98a4ac2606 |
 | 2026-12-26 09h/09h05/13h/20h30 | 4 Stories (mito obra pronta já está regularizada, resposta MITO habite-se e averbação, pergunta sabia o que é averbação, CTA mini guia) | 6b2e66102b0a871074cf6c29, 6b2e66112b0a871074cf6c2a, 6b2e661120526577bb577664, 6b2e661220526577bb577666 |
+| 2026-12-28 | Documentos do vendedor do terreno: checklist | 6b2fb7be73b72b98a41cfdc0 |
+| 2026-12-27 09h/09h05/13h/20h30 | 4 Stories (mito junto documentos depois da aprovação, resposta MITO, número 3 grupos de documentos, CTA post documentos do comprador) | 6b2fb7c91190b2fe8406b1c2, 6b2fb7c973b72b98a41d025e, 6b2fb7ca9150bd720aae9b1e, 6b2fb7cbb240e18b87efed3d |
