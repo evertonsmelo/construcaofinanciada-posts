@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-28",
+ "tema": "Documentos do vendedor do terreno: checklist",
+ "slides": [
+  {"type": "capa", "kicker": "Antes de fechar o terreno", "title": "O terreno é ótimo.", "em": "E o vendedor?", "icon": "terreno", "foot": "Os documentos que você deve pedir a quem vende."},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Conferir só o terreno e esquecer quem vende.", "fix": "peça os documentos do vendedor antes de dar qualquer sinal."},
+  {"type": "cards", "kicker": "Por que isso importa", "items": [
+    {"icon": "banco", "title": "Para o banco", "text": "O financiamento só avança com terreno e vendedor com a documentação em ordem."},
+    {"icon": "alerta", "title": "Para você", "text": "Dívidas ou processos do vendedor podem atingir o terreno e travar a compra."}
+  ]},
+  {"type": "checklist", "kicker": "Vendedor pessoa física", "title": "O que pedir", "items": ["RG, CPF e estado civil", "Certidão de casamento e dados do cônjuge, se casado", "Certidões negativas de débitos e de ações", "Comprovante de residência"]},
+  {"type": "checklist", "kicker": "Do terreno", "title": "E não esqueça", "items": ["Matrícula atualizada no cartório de imóveis", "Certidão de ônus reais", "IPTU sem débitos", "Se for empresa: contrato social e certidões"]},
+  {"type": "texto", "kicker": "Atenção", "title": "Vendedor casado? O cônjuge assina junto.", "body": ["Em muitos casos, a venda precisa da concordância do cônjuge.", "A lista exata depende do banco, do cartório e da situação do vendedor."]},
+  {"type": "cta", "title": "Documento certo, compra segura.", "body": "Do terreno às chaves, todos os passos no Guia Terreno + Construção.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem está procurando terreno."}
+ ]
+}

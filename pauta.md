@@ -29,7 +29,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 21 | Não pague o construtor adiantado | destaque | feito 2026-12-25 |
 | 22 | Habite-se e averbação: o fim da obra no papel | texto | feito 2026-12-26 |
 | 23 | Documentos do comprador: checklist | checklist | feito 2026-12-27 |
-| 24 | Documentos do vendedor do terreno: checklist | checklist | pendente |
+| 24 | Documentos do vendedor do terreno: checklist | checklist | feito 2026-12-28 |
 | 25 | Cláusula que protege seu sinal | texto | pendente |
 | 26 | Aluguel + juros da obra: planeje duas moradias | número | pendente |
 | 27 | Mitos: "o banco paga a obra de uma vez" | destaque | pendente |
