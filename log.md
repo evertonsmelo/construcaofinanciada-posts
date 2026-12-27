@@ -49,3 +49,5 @@
 | 2026-12-26 09h/09h05/13h/20h30 | 4 Stories (mito obra pronta já está regularizada, resposta MITO habite-se e averbação, pergunta sabia o que é averbação, CTA mini guia) | 6b2e66102b0a871074cf6c29, 6b2e66112b0a871074cf6c2a, 6b2e661120526577bb577664, 6b2e661220526577bb577666 |
 | 2026-12-28 | Documentos do vendedor do terreno: checklist | 6b2fb7be73b72b98a41cfdc0 |
 | 2026-12-27 09h/09h05/13h/20h30 | 4 Stories (mito junto documentos depois da aprovação, resposta MITO, número 3 grupos de documentos, CTA post documentos do comprador) | 6b2fb7c91190b2fe8406b1c2, 6b2fb7c973b72b98a41d025e, 6b2fb7ca9150bd720aae9b1e, 6b2fb7cbb240e18b87efed3d |
+| 2026-12-29 | Cláusula que protege seu sinal | 6b310910cd21efd2628d1373 |
+| 2026-12-28 09h/09h05/13h/20h30 | 4 Stories (mito matrícula dispensa olhar o vendedor, resposta MITO, dica cônjuge assina junto, CTA mini guia) | 6b31091dcd21efd2628d14c5, 6b31091d7b4f623d926bb9a6, 6b31091ed0309689438112e9, 6b31091ecd21efd2628d14ca |
