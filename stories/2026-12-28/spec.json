@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-28",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Se o terreno tem matrícula, não preciso olhar os documentos do vendedor."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Quem vende também precisa estar em dia.","body":"Dívidas ou processos do vendedor podem atingir o terreno. Peça as certidões antes de dar qualquer sinal."},
+  {"time":"13:00","type":"dica","kicker":"Dica rápida","title":"Vendedor casado? O cônjuge assina junto.","body":"Em muitos casos, a venda precisa da concordância do cônjuge. Confira antes de fechar.","icon":"contrato"},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}

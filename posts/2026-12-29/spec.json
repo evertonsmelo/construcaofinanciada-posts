@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-29",
+ "tema": "Cláusula que protege seu sinal",
+ "slides": [
+  {"type": "capa", "kicker": "Antes de dar o sinal", "title": "Deu o sinal e o crédito não saiu.", "em": "E agora?", "icon": "contrato", "foot": "A cláusula que protege o seu dinheiro."},
+  {"type": "texto", "kicker": "O risco", "title": "Sinal sem cláusula pode virar prejuízo.", "body": ["O financiamento passa por análise de crédito e avaliação do terreno.", "Se o crédito não sai e o contrato não prevê isso, você pode perder o sinal."]},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Assinar o compromisso de compra sem nenhuma condição.", "fix": "escreva no contrato que a compra depende da aprovação do financiamento."},
+  {"type": "checklist", "kicker": "No contrato", "title": "O que deixar claro", "items": ["Compra condicionada à aprovação do crédito", "Prazo para a análise do banco", "Devolução do sinal se o crédito for negado", "Documentos que o vendedor deve entregar"]},
+  {"type": "cards", "kicker": "Desistência sem cláusula", "items": [
+    {"icon": "alerta", "title": "Se você desiste", "text": "Em regra, quem comprou pode perder o valor do sinal."},
+    {"icon": "contrato", "title": "Se o vendedor desiste", "text": "Em regra, ele devolve o sinal e mais o equivalente, salvo o que o contrato disser."}
+  ]},
+  {"type": "texto", "kicker": "Atenção", "title": "Leia antes de assinar.", "body": ["Cada contrato tem suas regras. Na dúvida, peça para um advogado revisar.", "A cláusula não garante a aprovação. Ela protege o seu dinheiro se o crédito não sair."]},
+  {"type": "cta", "title": "Sinal protegido, compra tranquila.", "body": "Do terreno às chaves, todos os passos no Guia Terreno + Construção.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e mande para quem vai comprar terreno."}
+ ]
+}
