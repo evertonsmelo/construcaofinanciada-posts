@@ -51,3 +51,5 @@
 | 2026-12-27 09h/09h05/13h/20h30 | 4 Stories (mito junto documentos depois da aprovação, resposta MITO, número 3 grupos de documentos, CTA post documentos do comprador) | 6b2fb7c91190b2fe8406b1c2, 6b2fb7c973b72b98a41d025e, 6b2fb7ca9150bd720aae9b1e, 6b2fb7cbb240e18b87efed3d |
 | 2026-12-29 | Cláusula que protege seu sinal | 6b310910cd21efd2628d1373 |
 | 2026-12-28 09h/09h05/13h/20h30 | 4 Stories (mito matrícula dispensa olhar o vendedor, resposta MITO, dica cônjuge assina junto, CTA mini guia) | 6b31091dcd21efd2628d14c5, 6b31091d7b4f623d926bb9a6, 6b31091ed0309689438112e9, 6b31091ecd21efd2628d14ca |
+| 2026-12-30 | Aluguel + juros da obra: planeje duas moradias | 6b325a9d20fdbc2800082f59 |
+| 2026-12-29 09h/09h05/13h/20h30 | 4 Stories (mito sinal sempre volta, resposta MITO depende do contrato, pergunta já leu o compromisso de compra, CTA post cláusula do sinal) | 6b325aaa20fdbc28000834d5, 6b325aaa08cb2b40c1125bd7, 6b325aabd281bb90e85f7e42, 6b325aab2947d604205fa669 |
