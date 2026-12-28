@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-29",
+ "stories": [
+  {
+   "time": "09:00",
+   "type": "mito",
+   "statement": "Se o financiamento for negado, o sinal do terreno sempre volta para mim."
+  },
+  {
+   "time": "09:05",
+   "type": "resposta",
+   "verdict": "MITO",
+   "title": "Depende do que está no contrato.",
+   "body": "Sem uma cláusula que condicione a compra à aprovação do crédito, você pode perder o sinal. Deixe isso por escrito antes de assinar."
+  },
+  {
+   "time": "13:00",
+   "type": "pergunta",
+   "title": "Você já leu um compromisso de compra antes de assinar?",
+   "body": "Responda aqui no Direct: sim, não ou ainda vou comprar o terreno."
+  },
+  {
+   "time": "20:30",
+   "type": "cta",
+   "title": "Deu o sinal e o crédito não saiu?",
+   "body": "Post novo no perfil: a cláusula que protege o seu sinal.",
+   "button": "VER POST NO PERFIL",
+   "arrow": "TOQUE NO @ DO PERFIL E VEJA O POST"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-30",
+ "tema": "Aluguel + juros da obra: planeje duas moradias",
+ "slides": [
+  {"type": "capa", "kicker": "Durante a obra", "title": "Aluguel e obra no mesmo mês.", "em": "Seu orçamento aguenta?", "icon": "dinheiro", "foot": "Planeje duas moradias ao mesmo tempo."},
+  {"type": "texto", "kicker": "Como funciona", "title": "Enquanto a casa sobe, você ainda mora em outro lugar.", "body": ["O dinheiro da obra é liberado por etapas, após vistoria.", "Durante a obra, você paga juros sobre o valor já liberado. E, em geral, continua pagando aluguel."]},
+  {"type": "numero", "kicker": "Exemplo ilustrativo", "title": "Aluguel + encargos da obra", "big": "R$ 2.400", "body": "Aluguel de R$ 1.500 + R$ 900 de juros e encargos da obra = R$ 2.400 por mês.", "note": "Valores apenas ilustrativos. Os seus dependem do contrato, da renda e das regras vigentes."},
+  {"type": "cards", "kicker": "O que muda mês a mês", "items": [
+    {"icon": "obra", "title": "Mais obra, mais juros", "text": "A cada etapa liberada, o valor sobre o qual você paga juros aumenta."},
+    {"icon": "alerta", "title": "Atraso pesa", "text": "Cada mês a mais de obra é mais um mês de aluguel e de encargos."}
+  ]},
+  {"type": "checklist", "kicker": "Antes de assinar", "title": "Faça esta conta", "items": ["Aluguel até a entrega das chaves", "Encargos da obra crescendo por etapa", "Uma folga para meses de atraso", "Parcela final cabendo na renda (~30%)"]},
+  {"type": "destaque", "num": "!", "kicker": "Erro comum", "title": "Planejar só a parcela final e esquecer os meses de obra.", "fix": "monte um orçamento mensal para todo o período da obra, com aluguel e encargos juntos."},
+  {"type": "cta", "title": "Antes de começar, evite os erros que travam tudo.", "body": "Mini guia gratuito com os 3 erros que mais travam o financiamento.", "cta": "BAIXE GRÁTIS NO LINK DA BIO", "sub": "Salve e mande para quem vai construir."}
+ ]
+}
