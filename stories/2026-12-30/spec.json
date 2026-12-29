@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-30",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Durante a obra, só me preocupo com a parcela quando a casa ficar pronta."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"A obra já pesa no bolso antes das chaves.","body":"Você paga juros sobre o valor liberado a cada etapa. E, em geral, ainda paga aluguel. Planeje os dois juntos."},
+  {"time":"13:00","type":"numero","kicker":"Exemplo ilustrativo","big":"R$ 2.400","title":"por mês: aluguel + encargos da obra.","note":"Valores apenas ilustrativos. Os seus dependem do contrato e das regras vigentes."},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}

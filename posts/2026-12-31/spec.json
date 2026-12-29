@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-31",
+ "tema": "Mitos: \"o banco paga a obra de uma vez\"",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Mito do financiamento",
+   "title": "\"O banco paga",
+   "em": "a obra de uma vez.\"",
+   "icon": "banco",
+   "foot": "Não é assim. E isso muda o seu planejamento."
+  },
+  {
+   "type": "destaque",
+   "num": "✕",
+   "kicker": "Mito",
+   "title": "Contrato assinado, dinheiro todo na conta.",
+   "fixlabel": "Na verdade:",
+   "fix": "o dinheiro da obra é liberado por etapas, depois que a vistoria confirma o que foi construído."
+  },
+  {
+   "type": "obra",
+   "stage": 2,
+   "title": "Primeiro a etapa, depois o dinheiro.",
+   "body": "O engenheiro vistoria a obra. A parcela liberada corresponde ao que já foi executado."
+  },
+  {
+   "type": "cards",
+   "kicker": "O que isso significa",
+   "items": [
+    {
+     "icon": "dinheiro",
+     "title": "Você precisa de fôlego",
+     "text": "Às vezes é preciso tocar a etapa antes de o dinheiro dela sair."
+    },
+    {
+     "icon": "calc",
+     "title": "Juros sobre o liberado",
+     "text": "Durante a obra, você paga juros sobre o valor já liberado, não sobre o total."
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "kicker": "Para não travar",
+   "title": "Antes de começar",
+   "items": [
+    "Cronograma da obra por etapas",
+    "Reserva para iniciar cada etapa",
+    "Sem avanço na vistoria, a parcela não sai",
+    "Pagar o construtor pelo que está pronto"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Entenda cada etapa antes de começar.",
+   "body": "Liberação, vistoria e cronograma explicados no Guia Terreno + Construção.",
+   "cta": "GUIA COMPLETO NO LINK DA BIO",
+   "sub": "Salve e marque quem vai construir."
+  }
+ ]
+}

@@ -32,7 +32,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 24 | Documentos do vendedor do terreno: checklist | checklist | feito 2026-12-28 |
 | 25 | Cláusula que protege seu sinal | texto | feito 2026-12-29 |
 | 26 | Aluguel + juros da obra: planeje duas moradias | número | feito 2026-12-30 |
-| 27 | Mitos: "o banco paga a obra de uma vez" | destaque | pendente |
+| 27 | Mitos: "o banco paga a obra de uma vez" | destaque | feito 2026-12-31 |
 | 28 | Mitos: "com entrada eu já consigo" | destaque | pendente |
 | 29 | Composição de renda: financiar com cônjuge ou familiar | texto | pendente |
 | 30 | Prazo de até 35 anos: o que muda na parcela | número | pendente |
