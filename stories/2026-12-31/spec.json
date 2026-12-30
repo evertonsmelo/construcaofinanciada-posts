@@ -1,0 +1,9 @@
+{
+ "date": "2026-12-31",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Assinou o contrato, o banco deposita o dinheiro da obra inteira."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"O dinheiro sai por etapas.","body":"A cada fase, o engenheiro vistoria a obra e a parcela liberada corresponde ao que já foi construído."},
+  {"time":"13:00","type":"dica","kicker":"Dica rápida","title":"Tenha fôlego para começar cada etapa.","body":"Monte o cronograma por fases e guarde uma reserva. Sem avanço na vistoria, a próxima parcela não sai.","icon":"obra"},
+  {"time":"20:30","type":"cta","title":"Você sabe como o dinheiro da obra é liberado?","body":"Post novo no perfil: o mito do banco que paga tudo de uma vez.","button":"VER POST NO PERFIL","arrow":"TOQUE NO @ DO PERFIL E VEJA O POST"}
+ ]
+}

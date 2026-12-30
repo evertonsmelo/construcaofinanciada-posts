@@ -1,0 +1,65 @@
+{
+ "date": "2027-01-01",
+ "tema": "Mitos: \"com entrada eu já consigo\"",
+ "slides": [
+  {
+   "type": "capa",
+   "kicker": "Mito do financiamento",
+   "title": "\"Tenho a entrada,",
+   "em": "então já consigo.\"",
+   "icon": "credito",
+   "foot": "A entrada é só uma das peças."
+  },
+  {
+   "type": "destaque",
+   "num": "✕",
+   "kicker": "Mito",
+   "title": "Juntou a entrada, o financiamento está garantido.",
+   "fixlabel": "Na verdade:",
+   "fix": "a entrada é só o começo. Antes de liberar, o banco analisa você, o terreno e o projeto."
+  },
+  {
+   "type": "cards",
+   "kicker": "O que o banco olha",
+   "items": [
+    {
+     "icon": "calc",
+     "title": "Você e sua renda",
+     "text": "Nome em ordem e parcela de até cerca de 30% da renda."
+    },
+    {
+     "icon": "terreno",
+     "title": "Terreno e projeto",
+     "text": "Matrícula regular, documentos do vendedor, projeto aprovado e alvará."
+    }
+   ]
+  },
+  {
+   "type": "numero",
+   "kicker": "Exemplo ilustrativo",
+   "title": "Financiamento de até 80%",
+   "big": "20%",
+   "body": "Em um terreno + obra de R$ 300 mil, 20% de entrada seria R$ 60 mil. Mas ainda há cartório, impostos e reserva para imprevistos.",
+   "note": "Valores apenas ilustrativos. O percentual depende da avaliação e das regras vigentes."
+  },
+  {
+   "type": "checklist",
+   "kicker": "Antes de pedir o crédito",
+   "title": "Além da entrada",
+   "items": [
+    "Parcela simulada cabendo na renda",
+    "Nome e cadastro em ordem",
+    "Matrícula do terreno conferida",
+    "Projeto e alvará encaminhados",
+    "Reserva para custos e imprevistos"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Entrada pronta? Agora prepare o resto.",
+   "body": "Análise, documentos e etapas explicados no Guia Terreno + Construção.",
+   "cta": "GUIA COMPLETO NO LINK DA BIO",
+   "sub": "Salve e marque quem está juntando a entrada."
+  }
+ ]
+}
