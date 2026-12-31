@@ -57,3 +57,5 @@
 | 2026-12-30 09h/09h05/13h/20h30 | 4 Stories (mito só me preocupo com a parcela depois da obra, resposta MITO juros + aluguel, número R$ 2.400 ilustrativo, CTA mini guia) | 6b33ac43131484acaef585e9, 6b33ac4483506ddaddb957d8, 6b33ac44816c717eb7188927, 6b33ac44816c717eb7188929 |
 | 2027-01-01 | Mitos: "com entrada eu já consigo" | 6b34fdcf0ddb17bb3eda75eb |
 | 2026-12-31 09h/09h05/13h/20h30 | 4 Stories (mito banco deposita a obra inteira, resposta MITO por etapas, dica fôlego para cada etapa, CTA post banco paga de uma vez) | 6b34fddb066df54c827da3cb, 6b34fddb2d966fc1e39aed61, 6b34fddc6fcef7f14cf5ee9f, 6b34fddc897ea290667e825f |
+| 2027-01-02 | Composição de renda: financiar com cônjuge ou familiar | 6b364efdbb0f54f22ddc46d8 |
+| 2027-01-01 09h/09h05/13h/20h30 | 4 Stories (mito juntei a entrada está garantido, resposta MITO entrada é só o começo, pergunta meta para 2027, CTA mini guia) | 6b364f0b0ddb17bb3e6b463d, 6b364f0b2d966fc1e32ed1f3, 6b364f0c066df54c82107373, 6b364f0cbb0f54f22ddc52f8 |
