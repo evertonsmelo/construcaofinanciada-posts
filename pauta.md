@@ -34,7 +34,7 @@ Alterne formatos: carrossel educativo, número em destaque, checklist, erro + co
 | 26 | Aluguel + juros da obra: planeje duas moradias | número | feito 2026-12-30 |
 | 27 | Mitos: "o banco paga a obra de uma vez" | destaque | feito 2026-12-31 |
 | 28 | Mitos: "com entrada eu já consigo" | destaque | feito 2027-01-01 |
-| 29 | Composição de renda: financiar com cônjuge ou familiar | texto | pendente |
+| 29 | Composição de renda: financiar com cônjuge ou familiar | texto | feito 2027-01-02 |
 | 30 | Prazo de até 35 anos: o que muda na parcela | número | pendente |
 | 31 | Pergunte ao especialista (convite para dúvidas nos comentários) | texto + cta | pendente |
 | 32 | Glossário rápido: 6 palavras que o banco vai usar | carrossel cards | pendente |

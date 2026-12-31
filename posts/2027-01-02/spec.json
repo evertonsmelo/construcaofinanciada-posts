@@ -1,0 +1,22 @@
+{
+ "date": "2027-01-02",
+ "tema": "Composição de renda: financiar com cônjuge ou familiar",
+ "slides": [
+  {"type": "capa", "kicker": "Composição de renda", "title": "A renda não fecha sozinha?", "em": "Some com alguém.", "icon": "calc", "foot": "Financiar com cônjuge ou familiar."},
+  {"type": "texto", "kicker": "O que é", "title": "Duas rendas, um financiamento.", "body": "Na composição de renda, mais de uma pessoa entra no contrato. O banco soma as rendas para calcular a parcela que cabe no orçamento."},
+  {"type": "numero", "kicker": "Exemplo ilustrativo", "title": "Parcela de até cerca de 30% da renda", "big": "R$ 1.800", "body": "Renda de R$ 3.500 sozinho: parcela de até cerca de R$ 1.050. Somando outra renda de R$ 2.500, a soma é R$ 6.000 e a parcela pode chegar a cerca de R$ 1.800.", "note": "Valores apenas ilustrativos. A análise de crédito e as regras vigentes definem o seu caso."},
+  {"type": "cards", "kicker": "Quem costuma compor", "items": [
+    {"icon": "chaves", "title": "Cônjuge ou companheiro", "text": "O caso mais comum. Os dois entram no contrato."},
+    {"icon": "docs", "title": "Familiar", "text": "Pais, filhos ou irmãos, conforme as regras do banco na hora."}
+  ]},
+  {"type": "checklist", "kicker": "Antes de compor", "title": "Combine com quem entra", "items": [
+    "Os dois assinam e respondem pela dívida",
+    "Os dois passam pela análise de crédito",
+    "Nome e cadastro em ordem para ambos",
+    "Documentos e comprovantes de renda dos dois",
+    "Acordo claro sobre a casa e a parcela"
+  ]},
+  {"type": "destaque", "num": "!", "kicker": "Atenção", "title": "Compor renda é dividir o compromisso, não só a parcela.", "fixlabel": "Faça assim:", "fix": "converse antes, simule junto e só chame quem vai participar até o fim do contrato."},
+  {"type": "cta", "title": "Antes de compor, evite os erros que travam tudo.", "body": "Mini guia gratuito: os 3 erros que mais travam o financiamento.", "cta": "BAIXE GRÁTIS O MINI GUIA NO LINK DA BIO", "sub": "Salve e marque quem vai financiar com você."}
+ ]
+}

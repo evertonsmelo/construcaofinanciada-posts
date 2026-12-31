@@ -1,0 +1,9 @@
+{
+ "date": "2027-01-01",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Juntei a entrada, então o financiamento já está garantido."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"A entrada é só o começo.","body":"O banco ainda analisa a sua renda e o cadastro, o terreno e o projeto. E há custos de cartório e impostos além da entrada."},
+  {"time":"13:00","type":"pergunta","title":"Qual é a sua meta para a casa própria em 2027?","body":"Responda aqui no Direct: juntar a entrada, comprar o terreno ou começar a obra."},
+  {"time":"20:30","type":"cta","title":"3 erros que travam o seu financiamento.","body":"Mini guia gratuito, 8 páginas, linguagem simples.","button":"BAIXE GRÁTIS","link":"https://raw.githubusercontent.com/evertonsmelo/construcaofinanciada-posts/main/materiais/mini-guia-3-erros.pdf"}
+ ]
+}
