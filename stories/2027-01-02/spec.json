@@ -1,0 +1,9 @@
+{
+ "date": "2027-01-02",
+ "stories": [
+  {"time":"09:00","type":"mito","statement":"Só quem é casado pode somar renda no financiamento."},
+  {"time":"09:05","type":"resposta","verdict":"MITO","title":"Familiar também pode compor.","body":"Além do cônjuge ou companheiro, pais, filhos ou irmãos podem entrar, conforme as regras do banco. Todos assinam e respondem pela dívida."},
+  {"time":"13:00","type":"numero","kicker":"Exemplo ilustrativo","big":"R$ 6.000","title":"de renda somada: parcela de até cerca de R$ 1.800.","note":"Valores apenas ilustrativos. A análise de crédito e as regras vigentes definem o seu caso."},
+  {"time":"20:30","type":"cta","title":"A renda não fecha sozinha?","body":"Post novo no perfil: como funciona a composição de renda.","button":"VER POST NO PERFIL","arrow":"TOQUE NO @ DO PERFIL E VEJA O POST"}
+ ]
+}

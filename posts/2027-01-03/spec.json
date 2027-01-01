@@ -1,0 +1,22 @@
+{
+ "date": "2027-01-03",
+ "tema": "Prazo de até 35 anos: o que muda na parcela",
+ "slides": [
+  {"type": "capa", "kicker": "Prazo do financiamento", "title": "35 anos para pagar:", "em": "alívio ou armadilha?", "icon": "banco", "foot": "O que muda na parcela e no total."},
+  {"type": "texto", "kicker": "O que é", "title": "Prazo é o tempo para devolver o dinheiro.", "body": "No financiamento de terreno + construção, o prazo pode chegar a até 35 anos, conforme as regras vigentes e a análise do seu perfil. Quanto mais meses, mais o valor se divide."},
+  {"type": "numero", "kicker": "Exemplo ilustrativo", "title": "R$ 240 mil divididos em 35 anos", "big": "R$ 571", "body": "Só a devolução do valor, sem juros e seguros: em 20 anos (240 meses) seriam R$ 1.000 por mês. Em 35 anos (420 meses), cerca de R$ 571.", "note": "Conta simplificada e ilustrativa. A parcela real inclui juros, seguros e taxas, e depende da análise de crédito."},
+  {"type": "cards", "kicker": "Longo ou curto?", "items": [
+    {"icon": "chaves", "title": "Prazo longo", "text": "Parcela menor, mais fácil de caber em até cerca de 30% da renda."},
+    {"icon": "calc", "title": "Prazo curto", "text": "Parcela maior, mas você paga juros por menos tempo e quita antes."}
+  ]},
+  {"type": "destaque", "num": "!", "kicker": "Atenção", "title": "Mais meses também significa mais juros no total.", "fixlabel": "Faça assim:", "fix": "escolha um prazo em que a parcela caiba com folga e, quando sobrar dinheiro, avalie amortizar para encurtar o caminho."},
+  {"type": "checklist", "kicker": "Antes de escolher", "title": "Compare com calma", "items": [
+    "Simule o mesmo valor em prazos diferentes",
+    "Compare a parcela e o total pago",
+    "Deixe folga no orçamento para imprevistos",
+    "Lembre dos juros durante a obra",
+    "Pergunte sobre amortização antecipada"
+  ]},
+  {"type": "cta", "title": "Prazo certo é parcela que cabe na vida.", "body": "Simulação, prazo e etapas explicados passo a passo no Guia Terreno + Construção.", "cta": "GUIA COMPLETO NO LINK DA BIO", "sub": "Salve e marque quem está planejando a casa própria."}
+ ]
+}
