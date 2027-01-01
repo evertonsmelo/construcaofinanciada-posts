@@ -59,3 +59,5 @@
 | 2026-12-31 09h/09h05/13h/20h30 | 4 Stories (mito banco deposita a obra inteira, resposta MITO por etapas, dica fôlego para cada etapa, CTA post banco paga de uma vez) | 6b34fddb066df54c827da3cb, 6b34fddb2d966fc1e39aed61, 6b34fddc6fcef7f14cf5ee9f, 6b34fddc897ea290667e825f |
 | 2027-01-02 | Composição de renda: financiar com cônjuge ou familiar | 6b364efdbb0f54f22ddc46d8 |
 | 2027-01-01 09h/09h05/13h/20h30 | 4 Stories (mito juntei a entrada está garantido, resposta MITO entrada é só o começo, pergunta meta para 2027, CTA mini guia) | 6b364f0b0ddb17bb3e6b463d, 6b364f0b2d966fc1e32ed1f3, 6b364f0c066df54c82107373, 6b364f0cbb0f54f22ddc52f8 |
+| 2027-01-03 | Prazo de até 35 anos: o que muda na parcela | 6b37a0b65871fb99d567f60c |
+| 2027-01-02 09h/09h05/13h/20h30 | 4 Stories (mito só casado soma renda, resposta MITO familiar também compõe, número R$ 6.000 renda somada ilustrativo, CTA post composição de renda) | 6b37a0a25491fab350226803, 6b37a0b785d68a419c31557b, 6b37a0b757624d7ef7bbbfd8, 6b37a0b8392b2fb2d3af264e |
